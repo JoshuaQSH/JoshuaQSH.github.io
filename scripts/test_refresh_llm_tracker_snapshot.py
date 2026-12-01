@@ -32,7 +32,7 @@ class ModelRefreshTests(unittest.TestCase):
             "slug": "example-max", "name": 'Example "Max"',
             "shortName": "Example Max", "intelligenceIndex": 57.62237,
             "creator": {"name": "Example", "color": "#111111"},
-            "timescaleData": {"medianOutputSpeed": 45.678},
+            "headline": {"outputSpeed": 45.678},
             "price1mInputTokens": 4, "price1mOutputTokens": 20,
             "price1mBlended7To2To1": 3.01,
             "releaseDate": "2026-09-01", "parameters": 2800,
@@ -86,6 +86,19 @@ class ModelRefreshTests(unittest.TestCase):
         self.assertEqual(len(snapshot), 1)
         self.assertIsNone(snapshot[0]["blended_price"])
         self.assertIsNone(snapshot[0]["speed_tps"])
+
+    def test_provider_manifest_uses_answer_latency_not_first_token_latency(self):
+        row = {"label": "Example endpoint", "host": {"name": "Provider", "slug": "provider"},
+               "model": {"intelligenceIndex": 50}, "features": {"contextWindowTokens": 8192},
+               "pricing": {"price1mInputTokens": 1, "price1mOutputTokens": 5},
+               "performance": {"timeToFirstToken": 0.1, "timeToFirstAnswerToken": 2.5}}
+        with patch.object(tracker, "fetch_text", return_value=""), patch.object(
+            tracker, "manifest_payloads", return_value=iter([{"models": []}, [row]])
+        ):
+            rows, modern = tracker.fetch_provider_rows()
+        metrics = tracker.build_provider_leaderboard(rows, modern)["metrics"]
+        self.assertEqual(metrics["latency"]["rows"][0]["value"], 2.5)
+        self.assertEqual(metrics["price"]["rows"][0]["value"], 2)
 
     def test_legacy_feed_does_not_substitute_old_hardcoded_prices(self):
         html = '<script type="application/ld+json">' + json.dumps({

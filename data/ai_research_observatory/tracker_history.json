@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-10-16",
+  "reviewed_at": "2026-12-01",
   "fields": [
     {"name": "Systems / Operating systems", "venues": ["pldi", "popl", "sosp", "osdi", "oopsla"]},
     {"name": "Distributed / Parallel / Architecture", "venues": ["ppopp", "sc", "hpca", "asplos", "isca", "usenix-atc", "eurosys"]},
@@ -7,7 +7,10 @@
     {"name": "AI", "venues": ["neurips", "icml", "ijcai"]},
     {"name": "Software engineering", "venues": ["fse", "ase", "icse", "issta"]}
   ],
-  "not_held": [{"venue": "sosp", "years": [2020, 2022], "source": "https://sosp.org/"}],
+  "not_held": [
+    {"venue": "sosp", "years": [2020, 2022], "source": "https://sosp.org/"},
+    {"venue": "usenix-atc", "years": [2026], "source": "https://www.usenix.org/blog/2025-usenix-annual-meeting-report"}
+  ],
   "known": [
     {"venue": "pldi", "year": 2020, "submitted": 341, "accepted": 77, "scope": "main conference submission portal", "source": "https://pldi2020.hotcrp.com/"},
     {"venue": "pldi", "year": 2022, "submitted": 326, "accepted": 68, "scope": "main conference submission portal", "source": "https://pldi2022.hotcrp.com/"},
@@ -65,7 +68,10 @@
     {"venue": "neurips", "year": 2024, "submitted": 15671, "accepted": 4037, "scope": "main conference track", "source": "https://media.neurips.cc/Conferences/NeurIPS2024/NeurIPS2024-Fact_Sheet.pdf"},
     {"venue": "neurips", "year": 2025, "submitted": 21575, "accepted": 5290, "scope": "main conference track", "source": "https://media.neurips.cc/Conferences/NeurIPS2025/press/NeurIPS2025-Fact_Sheet.pdf"},
     {"venue": "icml", "year": 2025, "accepted": 3260, "scope": "main track; exact submission total not reported in cited fact sheet", "source": "https://media.icml.cc/Conferences/ICML2025/ICML2025_Fact_Sheet.pdf"},
+    {"venue": "icml", "year": 2026, "submitted": 24661, "accepted": 6552, "scope": "main conference track, as reported in the organizers' conference fact sheet", "source": "https://media.icml.cc/Conferences/ICML2026/ICML2026_Fact_Sheet.pdf"},
+    {"venue": "ijcai", "year": 2020, "submitted": 5680, "accepted": 704, "scope": "main paper selection, as reported in the IJCAI-PRICAI preface; excludes separately reported tracks", "source": "https://www.ijcai.org/proceedings/2020/preface.pdf"},
     {"venue": "ijcai", "year": 2022, "submitted": 4537, "accepted": 679, "scope": "main track; IJCAI-ECAI 2022", "source": "https://www.ijcai.org/proceedings/2022/preface.pdf"},
+    {"venue": "ijcai", "year": 2026, "accepted": 694, "scope": "IJCAI-ECAI accepted-papers list filtered to Main Track; excludes special tracks. No matching submission denominator verified.", "source": "https://2026.ijcai.org/accepted-papers/?ijtrack=main-track"},
     {"venue": "fse", "year": 2021, "submitted": 407, "accepted": 97, "scope": "research papers; 407 received, 396 reviewed", "source": "https://2021.esec-fse.org/"},
     {"venue": "fse", "year": 2023, "submitted": 470, "accepted": 127, "scope": "ESEC/FSE research paper submission portal", "source": "https://esecfse2023.hotcrp.com/"},
     {"venue": "fse", "year": 2025, "submitted": 515, "accepted": 135, "scope": "FSE main conference submission portal", "source": "https://fse2025.hotcrp.com/"},
@@ -77,6 +83,10 @@
     {"venue": "issta", "year": 2023, "submitted": 372, "accepted": 117, "scope": "main conference submission portal; paper types not separated", "source": "https://issta2023.hotcrp.com/"}
   ],
   "awards": [
+    {"venue": "SC", "year": 2026, "award": "Best Paper", "title": "Sensor Placement for Tsunami Early Warning via Large-Scale Bayesian Optimal Experimental Design", "field": "Scientific computing", "topics": ["experimental design", "Bayesian inference", "sensor placement"], "source": "https://sc26.supercomputing.org/program/awards/"},
+    {"venue": "SC", "year": 2026, "award": "Best Student Paper", "title": "Do We Need Tensor Cores for Stencil Computations?", "field": "Computer architecture", "topics": ["tensor cores", "stencil computations"], "source": "https://sc26.supercomputing.org/program/awards/"},
+    {"venue": "ICML", "year": 2026, "award": "Outstanding Paper", "title": "The Flexibility Trap: Rethinking the Value of Arbitrary Order in Diffusion Language Models", "field": "Language models", "topics": ["diffusion models", "LLMs", "generation order"], "source": "https://blog.icml.cc/2026/07/05/announcing-the-icml-2026-awards/"},
+    {"venue": "ICML", "year": 2026, "award": "Outstanding Paper", "title": "High-Accuracy Sampling for Diffusion Models and Log-Concave Distributions", "field": "Learning theory", "topics": ["diffusion models", "sampling", "log-concavity"], "source": "https://blog.icml.cc/2026/07/05/announcing-the-icml-2026-awards/"},
     {"venue": "NeurIPS", "year": 2025, "award": "Best Paper", "title": "Gated Attention for Large Language Models: Non-linearity, Sparsity, and Attention-Sink-Free", "field": "Language models", "topics": ["attention", "LLMs", "transformers"], "source": "https://blog.neurips.cc/2025/11/26/announcing-the-neurips-2025-best-paper-awards/"},
     {"venue": "NeurIPS", "year": 2025, "award": "Best Paper", "title": "1000 Layer Networks for Self-Supervised RL: Scaling Depth Can Enable New Goal-Reaching Capabilities", "field": "Reinforcement learning", "topics": ["reinforcement learning", "self-supervision"], "source": "https://blog.neurips.cc/2025/11/26/announcing-the-neurips-2025-best-paper-awards/"},
     {"venue": "NeurIPS", "year": 2024, "award": "Best Paper", "title": "Visual Autoregressive Modeling: Scalable Image Generation via Next-Scale Prediction", "field": "Generative vision", "topics": ["image generation", "autoregression"], "source": "https://blog.neurips.cc/2024/12/10/announcing-the-neurips-2024-best-paper-awards/"},

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-10-19",
-  "generated_at_pretty": "October 19, 2026",
-  "generated_at_iso": "2026-10-19T06:55:26+00:00",
+  "generated_at": "2026-12-01",
+  "generated_at_pretty": "December 1, 2026",
+  "generated_at_iso": "2026-12-01T15:55:06+00:00",
   "summary_note": "This tracker loads the latest repo snapshot. The button below checks GitHub for a newer snapshot at most once per day in this browser; official pricing pages can still change between repo refreshes.",
   "history_note": "History lines use official pricing snapshots that are stored in this repo. Some providers only have one official snapshot recorded so far, while others mix successive flagship or promo models.",
   "chart_defaults": {
@@ -12,29 +12,43 @@
   "api_pricing": [
     {
       "vendor": "OpenAI",
-      "product": "GPT-6 Astra (<=272K input)",
+      "product": "GPT-6.2 Astra (<=272K input)",
       "unit": "USD per 1M tokens",
-      "input_display": "$10.00",
-      "input_value": 10.0,
-      "cached_input_display": "$1.00",
-      "cached_input_value": 1.0,
-      "output_display": "$50.00",
-      "output_value": 50.0,
-      "notes": "Standard service. Cache writes cost $12.50 per 1M tokens. Above 272K input tokens, the full request costs 2x input/cache rates and 1.5x output rates. Regional processing adds 10%; Batch/Flex and Fast have separate rates.",
+      "input_display": "$8.00",
+      "input_value": 8,
+      "cached_input_display": "$0.40",
+      "cached_input_value": 0.4,
+      "output_display": "$40.00",
+      "output_value": 40,
+      "notes": "Standard service. Cache writes: $10 (30 minutes) or $20 (12 hours) per 1M tokens. Above 272K input tokens, the full request costs 2x input/cache rates and 1.5x output.",
       "official_link": "https://developers.openai.com/api/docs/pricing",
       "source_label": "OpenAI API pricing"
     },
     {
       "vendor": "OpenAI",
-      "product": "GPT-6 Sol (<=272K input)",
+      "product": "GPT-6.2 Sol (<=272K input)",
       "unit": "USD per 1M tokens",
       "input_display": "$2.00",
-      "input_value": 2.0,
-      "cached_input_display": "$0.20",
-      "cached_input_value": 0.2,
+      "input_value": 2,
+      "cached_input_display": "$0.10",
+      "cached_input_value": 0.1,
       "output_display": "$10.00",
-      "output_value": 10.0,
-      "notes": "Standard service. Cache writes cost $2.50 per 1M tokens. Above 272K input tokens, the full request costs 2x input/cache rates and 1.5x output rates. Regional processing adds 10%.",
+      "output_value": 10,
+      "notes": "Standard service. Cache writes: $2.5 (30 minutes) or $5 (12 hours) per 1M tokens. Above 272K input tokens, the full request costs 2x input/cache rates and 1.5x output.",
+      "official_link": "https://developers.openai.com/api/docs/pricing",
+      "source_label": "OpenAI API pricing"
+    },
+    {
+      "vendor": "OpenAI",
+      "product": "GPT-6.1 Terra (<=272K input)",
+      "unit": "USD per 1M tokens",
+      "input_display": "$1.00",
+      "input_value": 1,
+      "cached_input_display": "$0.05",
+      "cached_input_value": 0.05,
+      "output_display": "$5.00",
+      "output_value": 5,
+      "notes": "Standard service. Cache writes: $1.25 (30 minutes) or $2.5 (12 hours) per 1M tokens. Above 272K input tokens, the full request costs 2x input/cache rates and 1.5x output.",
       "official_link": "https://developers.openai.com/api/docs/pricing",
       "source_label": "OpenAI API pricing"
     },
@@ -48,9 +62,65 @@
       "cached_input_value": 0.01,
       "output_display": "$0.50",
       "output_value": 0.5,
-      "notes": "Standard service. Cache writes cost $0.125 per 1M tokens. Above 272K input tokens, the full request costs 2x input/cache rates and 1.5x output rates. Regional processing adds 10%.",
+      "notes": "Standard short-context pricing. Long-context, regional processing and cache writes are billed separately.",
       "official_link": "https://developers.openai.com/api/docs/pricing",
       "source_label": "OpenAI API pricing"
+    },
+    {
+      "vendor": "Google",
+      "product": "Gemini 4 Carbon",
+      "unit": "USD per 1M tokens",
+      "input_display": "$4.00",
+      "input_value": 4,
+      "cached_input_display": "$0.20",
+      "cached_input_value": 0.2,
+      "output_display": "$20.00",
+      "output_value": 20,
+      "notes": "Standard text tokens, including implicit cache hits. Output includes thinking tokens. Introductory pricing ended November 30.",
+      "official_link": "https://aistudio.google.com/docs/pricing#gemini-4-carbon",
+      "source_label": "Gemini API pricing"
+    },
+    {
+      "vendor": "Google",
+      "product": "Gemini 4 Argon",
+      "unit": "USD per 1M tokens",
+      "input_display": "$4.00",
+      "input_value": 4,
+      "cached_input_display": "$0.20",
+      "cached_input_value": 0.2,
+      "output_display": "$20.00",
+      "output_value": 20,
+      "notes": "Standard text tokens, including implicit cache hits. Output includes thinking tokens. Introductory pricing ended November 30.",
+      "official_link": "https://aistudio.google.com/docs/pricing#gemini-4-argon",
+      "source_label": "Gemini API pricing"
+    },
+    {
+      "vendor": "Google",
+      "product": "Gemini 4 Neon",
+      "unit": "USD per 1M tokens",
+      "input_display": "$3.00",
+      "input_value": 3,
+      "cached_input_display": "$0.15",
+      "cached_input_value": 0.15,
+      "output_display": "$15.00",
+      "output_value": 15,
+      "notes": "Standard text tokens, including implicit cache hits. Output includes thinking tokens.",
+      "official_link": "https://aistudio.google.com/docs/pricing#gemini-4-neon",
+      "source_label": "Gemini API pricing"
+    },
+    {
+      "vendor": "Google",
+      "product": "Gemini 4 Hydrogen",
+      "unit": "USD per 1M tokens",
+      "input_display": "$1.50",
+      "input_value": 1.5,
+      "cached_input_display": "$0.075",
+      "cached_input_value": 0.075,
+      "output_display": "$7.50",
+      "output_value": 7.5,
+      "notes": "Standard text tokens, including implicit cache hits. Output includes thinking tokens.",
+      "official_link": "https://aistudio.google.com/docs/pricing#gemini-4-hydrogen",
+      "source_label": "Gemini API pricing"
     },
     {
       "vendor": "Google",
@@ -62,7 +132,7 @@
       "cached_input_value": 0.075,
       "output_display": "$3.75 (through 2026-12-31)",
       "output_value": 3.75,
-      "notes": "Current promotional standard-tier pricing for Google's most capable Flash model. On January 1, 2027, prices become $1.50 input, $0.15 cached input, and $7.50 output; cache storage also rises from $0.50 to $1.00 per 1M tokens per hour.",
+      "notes": "Current promotional standard-tier pricing. On January 1, 2027, prices become $1.50 input, $0.15 cached input, and $7.50 output; cache storage also rises from $0.50 to $1.00 per 1M tokens per hour.",
       "official_link": "https://ai.google.dev/gemini-api/docs/pricing#gemini-3.8-flash",
       "source_label": "Gemini API pricing"
     },
@@ -82,31 +152,31 @@
     },
     {
       "vendor": "Anthropic",
-      "product": "Claude Fable 5.1",
+      "product": "Claude Fable 5.2",
       "unit": "USD per 1M tokens",
-      "input_display": "$10.00",
-      "input_value": 10.0,
-      "cached_input_display": "$0.25 (cache read)",
-      "cached_input_value": 0.25,
-      "output_display": "$50.00",
-      "output_value": 50.0,
-      "notes": "Public API model. Cache reads cost 2.5% of base input, not the older 10% rate. Cache writes cost $12.50 (5 minutes) or $20 (1 hour) per 1M tokens. US-only inference is 1.1x standard pricing.",
+      "input_display": "$8.00",
+      "input_value": 8,
+      "cached_input_display": "$0.20",
+      "cached_input_value": 0.2,
+      "output_display": "$40.00",
+      "output_value": 40,
+      "notes": "Cache writes: $10 (5 minutes) or $16 (1 hour) per 1M tokens.",
       "official_link": "https://platform.claude.com/docs/en/about-claude/pricing",
       "source_label": "Claude API pricing"
     },
     {
       "vendor": "Anthropic",
-      "product": "Claude Mythos 5.1 (limited access)",
+      "product": "Claude Mythos 5.2 (limited access)",
       "unit": "USD per 1M tokens",
-      "input_display": "$10.00",
-      "input_value": 10.0,
-      "cached_input_display": "$0.25 (cache read)",
-      "cached_input_value": 0.25,
-      "output_display": "$50.00",
-      "output_value": 50.0,
-      "notes": "Invitation-only Project Glasswing model; not a self-serve offering. Shares Fable 5.1 specifications and pricing. Cache writes cost $12.50 (5 minutes) or $20 (1 hour) per 1M tokens.",
-      "official_link": "https://platform.claude.com/docs/en/models/mythos-5-1/overview",
-      "source_label": "Anthropic Mythos 5.1 availability and pricing"
+      "input_display": "$8.00",
+      "input_value": 8,
+      "cached_input_display": "$0.20",
+      "cached_input_value": 0.2,
+      "output_display": "$40.00",
+      "output_value": 40,
+      "notes": "Restricted access; not a self-serve alternative to Fable. Cache writes: $10 (5 minutes) or $16 (1 hour).",
+      "official_link": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "source_label": "Claude API pricing"
     },
     {
       "vendor": "Anthropic",
@@ -124,21 +194,35 @@
     },
     {
       "vendor": "Anthropic",
-      "product": "Claude Sonnet 5",
+      "product": "Claude Sonnet 5.5",
       "unit": "USD per 1M tokens",
       "input_display": "$2.00",
-      "input_value": 2.0,
-      "cached_input_display": "$0.20 (cache read)",
-      "cached_input_value": 0.2,
+      "input_value": 2,
+      "cached_input_display": "$0.10",
+      "cached_input_value": 0.1,
       "output_display": "$10.00",
-      "output_value": 10.0,
-      "notes": "Published rates rechecked September 25, 2026. Cache writes cost $2.50 (5 minutes) or $4 (1 hour) per 1M tokens.",
+      "output_value": 10,
+      "notes": "Cache writes: $2.50 (5 minutes) or $4 (1 hour) per 1M tokens.",
+      "official_link": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "source_label": "Claude API pricing"
+    },
+    {
+      "vendor": "Anthropic",
+      "product": "Claude Haiku 5.5 (<=100K input)",
+      "unit": "USD per 1M tokens",
+      "input_display": "$0.10",
+      "input_value": 0.1,
+      "cached_input_display": "$0.01",
+      "cached_input_value": 0.01,
+      "output_display": "$0.50",
+      "output_value": 0.5,
+      "notes": "Above 100,000 prompt tokens: $0.50 input, $0.05 cache read and $2.50 output per 1M tokens.",
       "official_link": "https://platform.claude.com/docs/en/about-claude/pricing",
       "source_label": "Claude API pricing"
     },
     {
       "vendor": "DeepSeek",
-      "product": "DeepSeek V4.1 Flash (deepseek-flash)",
+      "product": "DeepSeek V4.1 Flash 1017 (deepseek-flash)",
       "unit": "USD per 1M tokens",
       "input_display": "$0.30 peak / $0.15 off-peak",
       "input_value": 0.3,
@@ -166,17 +250,17 @@
     },
     {
       "vendor": "Qwen / Alibaba Cloud",
-      "product": "qwen3.8-max",
+      "product": "qwen4-max (Singapore / International)",
       "unit": "USD per 1M tokens",
-      "input_display": "$2.00 (Singapore / International)",
-      "input_value": 2.0,
-      "cached_input_display": "See Model Studio console",
-      "cached_input_value": null,
-      "output_display": "$6.00 (Singapore / International)",
-      "output_value": 6.0,
-      "notes": "Pay-as-you-go for up to 1M input tokens, both thinking and non-thinking. Other deployment regions have different rates. The cache documentation explicitly excludes Qwen3.8 Max from the generic 10% explicit / 20% implicit cache-hit rules and directs users to the console; no cache price is assumed here.",
-      "official_link": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
-      "source_label": "Alibaba Cloud Model Studio pricing"
+      "input_display": "$1.50",
+      "input_value": 1.5,
+      "cached_input_display": "$0.075",
+      "cached_input_value": 0.075,
+      "output_display": "$4.50",
+      "output_value": 4.5,
+      "notes": "Up to 1M input tokens. Explicit and implicit cache hits have the same price; explicit cache writes cost $1.875 (5 minutes) or $3 (1 hour). Other regions have different rates.",
+      "official_link": "https://docs.qwencloud.com/developer-guides/run-and-scale/explicit-cache-qwen4",
+      "source_label": "QwenCloud regional pricing"
     },
     {
       "vendor": "Together AI / Z AI",
@@ -194,6 +278,20 @@
     },
     {
       "vendor": "Moonshot AI / Kimi",
+      "product": "kimi-k3.1-pro",
+      "unit": "USD per 1M tokens",
+      "input_display": "$2.00",
+      "input_value": 2,
+      "cached_input_display": "$0.20",
+      "cached_input_value": 0.2,
+      "output_display": "$10.00",
+      "output_value": 10,
+      "notes": "1M-token context. Cache writes: $2 (5 minutes) or $4 (1 hour). The separate Highspeed endpoint costs $4 input, $0.20 cached input and $20 output.",
+      "official_link": "https://platform.kimi.ai/docs/pricing/chat",
+      "source_label": "Kimi API Platform pricing"
+    },
+    {
+      "vendor": "Moonshot AI / Kimi",
       "product": "kimi-k3",
       "unit": "USD per 1M tokens",
       "input_display": "$3.00 (cache miss)",
@@ -203,7 +301,7 @@
       "output_display": "$15.00",
       "output_value": 15.0,
       "notes": "Open-weight native multimodal model with a 1,048,576-token context window. Cache writes cost $3 (5-minute TTL) or $6 (1-hour TTL) per 1M tokens, separate from $0.30 cache reads.",
-      "official_link": "https://platform.kimi.ai/docs/pricing/chat.md",
+      "official_link": "https://platform.kimi.ai/docs/pricing/chat",
       "source_label": "Kimi API Platform pricing"
     },
     {
@@ -216,8 +314,8 @@
       "cached_input_value": 0.19,
       "output_display": "$4.00",
       "output_value": 4.0,
-      "notes": "Dedicated coding model with a 262,144-token context window. The high-speed variant is $1.90 cache-miss input, $0.38 cache-hit input, and $8.00 output per 1M tokens.",
-      "official_link": "https://platform.kimi.ai/docs/pricing/chat.md",
+      "notes": "Existing accounts only since October 31; retirement planned by the end of December 2026. Dedicated coding model with a 262,144-token context window. The high-speed variant is $1.90 cache-miss input, $0.38 cache-hit input, and $8.00 output per 1M tokens.",
+      "official_link": "https://platform.kimi.ai/docs/pricing/chat",
       "source_label": "Kimi K2.7 Code pricing"
     },
     {
@@ -230,7 +328,7 @@
       "cached_input_value": 0.0036,
       "output_display": "$0.87 (overseas)",
       "output_value": 0.87,
-      "notes": "Overseas real-time API pricing; cache writes are temporarily free. Batch is half-price. The separate UltraSpeed variant costs $4.35 input, $0.036 cached input and $8.70 output. MiMo V2.5 Pro and V2.5 retire October 21, 2026 at 10:00 Beijing time.",
+      "notes": "Overseas real-time API pricing; cache writes are temporarily free. Batch is half-price. The separate UltraSpeed variant costs $4.35 input, $0.036 cached input and $8.70 output.",
       "official_link": "https://mimo.mi.com/static/docs/price/pay-as-you-go.md",
       "source_label": "Xiaomi MiMo pay-as-you-go pricing"
     },
@@ -259,7 +357,7 @@
       "output_display": "$1.20 (<=512K)",
       "output_value": 1.2,
       "notes": "Global standard-service rates after the published permanent 50% reduction. Above 512K input tokens: $0.60 input, $0.12 cache read and $2.40 output. Priority service costs 1.5x standard rates.",
-      "official_link": "https://platform.minimax.io/docs/guides/pricing-paygo",
+      "official_link": "https://platform.minimax.io/docs/pricing/overview",
       "source_label": "MiniMax global API pricing"
     },
     {
@@ -302,17 +400,25 @@
     },
     {
       "vendor": "OpenAI",
-      "plan": "ChatGPT Pro 5x",
+      "plan": "ChatGPT Pro 100",
       "price_display": "$100 / month",
-      "notes": "Pro capabilities with 5x the Plus usage allowance. No annual billing.",
+      "notes": "Monthly individual plan; Ultrafast is not included.",
       "official_link": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers",
       "source_label": "OpenAI ChatGPT Pro tiers"
     },
     {
       "vendor": "OpenAI",
-      "plan": "ChatGPT Pro 20x",
+      "plan": "ChatGPT Pro 200",
       "price_display": "$200 / month",
-      "notes": "20x the Plus usage allowance. New sign-ups and upgrades paused since September 10, 2026; existing subscriptions continue, with a limited one-time return option for eligible former subscribers. No annual billing.",
+      "notes": "Open to new subscriptions again. Includes Ultrafast for GPT-6.2 Sol in Codex only.",
+      "official_link": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers",
+      "source_label": "OpenAI ChatGPT Pro tiers"
+    },
+    {
+      "vendor": "OpenAI",
+      "plan": "ChatGPT Pro 500",
+      "price_display": "$500 / month",
+      "notes": "Highest included usage of the three Pro subscriptions; includes Ultrafast. API billing is separate.",
       "official_link": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers",
       "source_label": "OpenAI ChatGPT Pro tiers"
     },
@@ -570,6 +676,14 @@
           "input_hit": 1.0,
           "output": 50.0,
           "source": "https://developers.openai.com/api/docs/pricing"
+        },
+        {
+          "date": "2026-12-01",
+          "model": "GPT-6.2 Astra (<=272K input)",
+          "input_miss": 8,
+          "input_hit": 0.4,
+          "output": 40,
+          "source": "https://developers.openai.com/api/docs/pricing"
         }
       ]
     },
@@ -617,13 +731,21 @@
           "input_hit": 0.075,
           "output": 3.75,
           "source": "https://ai.google.dev/gemini-api/docs/pricing#gemini-3.8-flash"
+        },
+        {
+          "date": "2026-12-01",
+          "model": "Gemini 4 Carbon",
+          "input_miss": 4,
+          "input_hit": 0.2,
+          "output": 20,
+          "source": "https://aistudio.google.com/docs/pricing#gemini-4-carbon"
         }
       ]
     },
     "anthropic": {
       "label": "Anthropic",
       "currency": "USD per 1M tokens",
-      "note": "Anthropic public API snapshots across selected flagship models. The latest point follows Opus 5.5; Fable 5.1 is priced separately in the API table.",
+      "note": "Selected Anthropic flagship API observations. A change of model in this series is not a price change for the earlier model.",
       "points": [
         {
           "date": "2026-03-19",
@@ -672,6 +794,14 @@
           "input_hit": 0.2,
           "output": 20.0,
           "source": "https://platform.claude.com/docs/en/about-claude/pricing"
+        },
+        {
+          "date": "2026-12-01",
+          "model": "Claude Fable 5.2",
+          "input_miss": 8,
+          "input_hit": 0.2,
+          "output": 40,
+          "source": "https://platform.claude.com/docs/en/about-claude/pricing"
         }
       ]
     },
@@ -709,7 +839,7 @@
     "qwen": {
       "label": "Qwen / Alibaba Cloud",
       "currency": "USD per 1M tokens",
-      "note": "Alibaba Cloud Singapore / International pricing; earlier points include promotions. Qwen3.8 Max cache-hit pricing is console-only, so its cached-input value is unavailable.",
+      "note": "Singapore / International rates. Missing cache prices were not verified at the time of those observations; earlier observations can include promotions.",
       "points": [
         {
           "date": "2026-03-19",
@@ -750,6 +880,14 @@
           "input_hit": null,
           "output": 6.0,
           "source": "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+        },
+        {
+          "date": "2026-12-01",
+          "model": "qwen4-max (Singapore / International)",
+          "input_miss": 1.5,
+          "input_hit": 0.075,
+          "output": 4.5,
+          "source": "https://docs.qwencloud.com/developer-guides/run-and-scale/explicit-cache-qwen4"
         }
       ]
     },
@@ -781,6 +919,14 @@
           "input_hit": 0.3,
           "output": 15.0,
           "source": "https://platform.kimi.ai/"
+        },
+        {
+          "date": "2026-12-01",
+          "model": "kimi-k3.1-pro",
+          "input_miss": 2,
+          "input_hit": 0.2,
+          "output": 10,
+          "source": "https://platform.kimi.ai/docs/pricing/chat"
         }
       ]
     },
@@ -909,148 +1055,148 @@
       ]
     }
   },
-  "subscription_missing_note": "DeepSeek has no comparable paid subscription price verified in this review. Subscription amounts are USD unless labeled otherwise; regional taxes, checkout offers and legacy-plan eligibility can differ. API billing is separate from consumer and coding subscriptions.",
+  "subscription_missing_note": "ChatGPT Pro tiers were rechecked December 1, 2026; other subscription rows are September 25 observations. USD unless noted; regional checkout prices, eligibility and taxes can differ. No comparable paid DeepSeek subscription was verified in the September review.",
   "benchmark_snapshot": {
     "note": "Top 10 non-deprecated model/reasoning configurations by Artificial Analysis Intelligence Index. Scores, speeds and prices are from the same dated snapshot; benchmark versions can change, so scores are not necessarily comparable with older snapshots. Missing values remain unavailable. Blended prices use uncached input/output tokens in a 3:1 ratio, not AA's cache-weighted mix.",
     "source_url": "https://artificialanalysis.ai/models",
     "source_label": "Artificial Analysis models leaderboard",
-    "generated_at_pretty": "October 19, 2026",
+    "generated_at_pretty": "December 1, 2026",
     "models": [
       {
         "vendor": "Anthropic",
+        "model": "Claude Fable 5.2 (Max, Default Fallback)",
+        "short_label": "Claude Fable 5.2 (max)",
+        "intelligence": 64.77,
+        "speed_tps": 109.29,
+        "blended_price": 16.0,
+        "input_price": 8.0,
+        "output_price": 40.0,
+        "detail_url": "https://artificialanalysis.ai/models/claude-fable-5-2",
+        "detail_label": "Model details",
+        "color": "#cc785c"
+      },
+      {
+        "vendor": "Anthropic",
+        "model": "Claude Fable 5.2 (Xhigh, Default Fallback)",
+        "short_label": "Claude Fable 5.2 (xhigh)",
+        "intelligence": 62.22,
+        "speed_tps": 108.58,
+        "blended_price": 16.0,
+        "input_price": 8.0,
+        "output_price": 40.0,
+        "detail_url": "https://artificialanalysis.ai/models/claude-fable-5-2-xhigh",
+        "detail_label": "Model details",
+        "color": "#cc785c"
+      },
+      {
+        "vendor": "OpenAI",
+        "model": "GPT-6.2 Astra (Max)",
+        "short_label": "GPT-6.2 Astra (max)",
+        "intelligence": 62.19,
+        "speed_tps": 40.18,
+        "blended_price": 16.0,
+        "input_price": 8.0,
+        "output_price": 40.0,
+        "detail_url": "https://artificialanalysis.ai/models/gpt-6-2-astra",
+        "detail_label": "Model details",
+        "color": "#1f1f1f"
+      },
+      {
+        "vendor": "Anthropic",
+        "model": "Claude Fable 5.2 (High, Default Fallback)",
+        "short_label": "Claude Fable 5.2 (high)",
+        "intelligence": 61.87,
+        "speed_tps": 107.65,
+        "blended_price": 16.0,
+        "input_price": 8.0,
+        "output_price": 40.0,
+        "detail_url": "https://artificialanalysis.ai/models/claude-fable-5-2-high",
+        "detail_label": "Model details",
+        "color": "#cc785c"
+      },
+      {
+        "vendor": "OpenAI",
+        "model": "GPT-6.2 Astra (Xhigh)",
+        "short_label": "GPT-6.2 Astra (xhigh)",
+        "intelligence": 61.76,
+        "speed_tps": 39.21,
+        "blended_price": 16.0,
+        "input_price": 8.0,
+        "output_price": 40.0,
+        "detail_url": "https://artificialanalysis.ai/models/gpt-6-2-astra-xhigh",
+        "detail_label": "Model details",
+        "color": "#1f1f1f"
+      },
+      {
+        "vendor": "Google",
+        "model": "Gemini 4 Neon (Xhigh)",
+        "short_label": "Gemini 4 Neon (xhigh)",
+        "intelligence": 61.55,
+        "speed_tps": 102.98,
+        "blended_price": 6.0,
+        "input_price": 3.0,
+        "output_price": 15.0,
+        "detail_url": "https://artificialanalysis.ai/models/gemini-4-neon",
+        "detail_label": "Model details",
+        "color": "#34A853"
+      },
+      {
+        "vendor": "OpenAI",
+        "model": "GPT-6.2 Astra (High)",
+        "short_label": "GPT-6.2 Astra (high)",
+        "intelligence": 60.29,
+        "speed_tps": 39.88,
+        "blended_price": 16.0,
+        "input_price": 8.0,
+        "output_price": 40.0,
+        "detail_url": "https://artificialanalysis.ai/models/gpt-6-2-astra-high",
+        "detail_label": "Model details",
+        "color": "#1f1f1f"
+      },
+      {
+        "vendor": "Google",
+        "model": "Gemini 4 Carbon (High)",
+        "short_label": "Gemini 4 Carbon (high)",
+        "intelligence": 60.13,
+        "speed_tps": 58.22,
+        "blended_price": 8.0,
+        "input_price": 4.0,
+        "output_price": 20.0,
+        "detail_url": "https://artificialanalysis.ai/models/gemini-4-carbon",
+        "detail_label": "Model details",
+        "color": "#34A853"
+      },
+      {
+        "vendor": "Google",
+        "model": "Gemini 4 Neon (High)",
+        "short_label": "Gemini 4 Neon (high)",
+        "intelligence": 59.82,
+        "speed_tps": 97.26,
+        "blended_price": 6.0,
+        "input_price": 3.0,
+        "output_price": 15.0,
+        "detail_url": "https://artificialanalysis.ai/models/gemini-4-neon-high",
+        "detail_label": "Model details",
+        "color": "#34A853"
+      },
+      {
+        "vendor": "Anthropic",
         "model": "Claude Opus 5.5 (Max, Default Fallback)",
-        "short_label": "Claude Opus 5.5 (max with fallback)",
-        "intelligence": 57.62,
-        "speed_tps": 97.79,
+        "short_label": "Claude Opus 5.5 (max)",
+        "intelligence": 59.12,
+        "speed_tps": 114.99,
         "blended_price": 8.0,
         "input_price": 4.0,
         "output_price": 20.0,
         "detail_url": "https://artificialanalysis.ai/models/claude-opus-5-5",
         "detail_label": "Model details",
         "color": "#cc785c"
-      },
-      {
-        "vendor": "Anthropic",
-        "model": "Claude Sonnet 5.5 (Max, Default Fallback)",
-        "short_label": "Claude Sonnet 5.5 (max with fallback)",
-        "intelligence": 56.0,
-        "speed_tps": 135.83,
-        "blended_price": 4.0,
-        "input_price": 2.0,
-        "output_price": 10.0,
-        "detail_url": "https://artificialanalysis.ai/models/claude-sonnet-5-5",
-        "detail_label": "Model details",
-        "color": "#cc785c"
-      },
-      {
-        "vendor": "Anthropic",
-        "model": "Claude Opus 5.5 (Xhigh, Default Fallback)",
-        "short_label": "Claude Opus 5.5 (xhigh with fallback)",
-        "intelligence": 55.99,
-        "speed_tps": 84.95,
-        "blended_price": 8.0,
-        "input_price": 4.0,
-        "output_price": 20.0,
-        "detail_url": "https://artificialanalysis.ai/models/claude-opus-5-5-xhigh",
-        "detail_label": "Model details",
-        "color": "#cc785c"
-      },
-      {
-        "vendor": "Meta",
-        "model": "Muse Wonder Full (Max)",
-        "short_label": "Muse Wonder Full (max)",
-        "intelligence": 55.8,
-        "speed_tps": null,
-        "blended_price": null,
-        "input_price": null,
-        "output_price": null,
-        "detail_url": "https://artificialanalysis.ai/models/muse-wonder-full",
-        "detail_label": "Model details",
-        "color": "#0089f4"
-      },
-      {
-        "vendor": "Anthropic",
-        "model": "Claude Opus 5.5 (High, Default Fallback)",
-        "short_label": "Claude Opus 5.5 (high with fallback)",
-        "intelligence": 53.58,
-        "speed_tps": 82.1,
-        "blended_price": 8.0,
-        "input_price": 4.0,
-        "output_price": 20.0,
-        "detail_url": "https://artificialanalysis.ai/models/claude-opus-5-5-high",
-        "detail_label": "Model details",
-        "color": "#cc785c"
-      },
-      {
-        "vendor": "Anthropic",
-        "model": "Claude Fable 5.1 (Max, Default Fallback)",
-        "short_label": "Claude Fable 5.1 (max with fallback)",
-        "intelligence": 53.35,
-        "speed_tps": 68.22,
-        "blended_price": 20.0,
-        "input_price": 10.0,
-        "output_price": 50.0,
-        "detail_url": "https://artificialanalysis.ai/models/claude-fable-5-1",
-        "detail_label": "Model details",
-        "color": "#cc785c"
-      },
-      {
-        "vendor": "Anthropic",
-        "model": "Claude Fable 5.1 (Xhigh, Default Fallback)",
-        "short_label": "Claude Fable 5.1 (xhigh with fallback)",
-        "intelligence": 53.2,
-        "speed_tps": 63.74,
-        "blended_price": 20.0,
-        "input_price": 10.0,
-        "output_price": 50.0,
-        "detail_url": "https://artificialanalysis.ai/models/claude-fable-5-1-xhigh",
-        "detail_label": "Model details",
-        "color": "#cc785c"
-      },
-      {
-        "vendor": "OpenAI",
-        "model": "GPT-6 Astra (Max)",
-        "short_label": "GPT-6 Astra (max)",
-        "intelligence": 52.67,
-        "speed_tps": 69.29,
-        "blended_price": 20.0,
-        "input_price": 10.0,
-        "output_price": 50.0,
-        "detail_url": "https://artificialanalysis.ai/models/gpt-6-astra",
-        "detail_label": "Model details",
-        "color": "#1f1f1f"
-      },
-      {
-        "vendor": "Google",
-        "model": "Gemini 4 Argon (High)",
-        "short_label": "Gemini 4 Argon (high)",
-        "intelligence": 52.56,
-        "speed_tps": 84.95,
-        "blended_price": 4.0,
-        "input_price": 2.0,
-        "output_price": 10.0,
-        "detail_url": "https://artificialanalysis.ai/models/gemini-4-argon",
-        "detail_label": "Model details",
-        "color": "#34A853"
-      },
-      {
-        "vendor": "Meta",
-        "model": "Muse Wonder (Max)",
-        "short_label": "Muse Wonder (max)",
-        "intelligence": 52.39,
-        "speed_tps": 176.45,
-        "blended_price": 8.0,
-        "input_price": 4.0,
-        "output_price": 20.0,
-        "detail_url": "https://artificialanalysis.ai/models/muse-wonder",
-        "detail_label": "Model details",
-        "color": "#0089f4"
       }
     ]
   },
   "provider_leaderboard": {
     "default_metric": "intelligence",
-    "generated_at_pretty": "October 19, 2026",
+    "generated_at_pretty": "December 1, 2026",
     "source_url": "https://artificialanalysis.ai/leaderboards/providers",
     "source_label": "Artificial Analysis provider leaderboard",
     "note": "Each provider rank uses that provider's best currently benchmarked endpoint for the selected metric, so the representative model can change across metrics.",
@@ -1063,201 +1209,201 @@
           {
             "rank": 1,
             "provider": "Anthropic",
-            "model": "Claude Opus 5.5 (max with fallback)",
-            "value": 57.62237,
+            "model": "Claude Fable 5.2 (max)",
+            "value": 64.765616,
             "detail_url": "https://artificialanalysis.ai/providers/anthropic",
             "detail_label": "Provider details"
           },
           {
             "rank": 2,
-            "provider": "Google",
-            "model": "Claude Opus 5.5 (max with fallback)",
-            "value": 57.62237,
-            "detail_url": "https://artificialanalysis.ai/providers/google",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 3,
-            "provider": "Amazon Bedrock",
-            "model": "Claude Opus 5.5 (max with fallback)",
-            "value": 57.62237,
-            "detail_url": "https://artificialanalysis.ai/providers/amazon_bedrock",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 4,
-            "provider": "Microsoft Azure",
-            "model": "Claude Opus 5.5 (max with fallback)",
-            "value": 57.62237,
-            "detail_url": "https://artificialanalysis.ai/providers/azure",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 5,
             "provider": "OpenAI",
-            "model": "GPT-6 Astra (max)",
-            "value": 52.673669,
+            "model": "GPT-6.2 Astra (max)",
+            "value": 62.189304,
             "detail_url": "https://artificialanalysis.ai/providers/openai",
             "detail_label": "Provider details"
           },
           {
+            "rank": 3,
+            "provider": "Google",
+            "model": "Gemini 4 Neon (xhigh)",
+            "value": 61.549764,
+            "detail_url": "https://artificialanalysis.ai/providers/google",
+            "detail_label": "Provider details"
+          },
+          {
+            "rank": 4,
+            "provider": "Amazon Bedrock",
+            "model": "Claude Opus 5.5 (max)",
+            "value": 59.124972,
+            "detail_url": "https://artificialanalysis.ai/providers/amazon_bedrock",
+            "detail_label": "Provider details"
+          },
+          {
+            "rank": 5,
+            "provider": "Microsoft Azure",
+            "model": "Claude Opus 5.5 (max)",
+            "value": 59.124972,
+            "detail_url": "https://artificialanalysis.ai/providers/azure",
+            "detail_label": "Provider details"
+          },
+          {
             "rank": 6,
-            "provider": "Meta",
-            "model": "Muse Wonder (max)",
-            "value": 52.393895,
-            "detail_url": "https://artificialanalysis.ai/providers/meta",
+            "provider": "Together AI",
+            "model": "Kimi K3.1 Pro",
+            "value": 46.553634,
+            "detail_url": "https://artificialanalysis.ai/providers/togetherai",
             "detail_label": "Provider details"
           },
           {
             "rank": 7,
-            "provider": "SpaceXAI",
-            "model": "Grok 4.7 (xhigh)",
-            "value": 46.446551,
-            "detail_url": "https://artificialanalysis.ai/providers/xai",
+            "provider": "Modal",
+            "model": "Kimi K3.1 Pro",
+            "value": 46.553634,
+            "detail_url": "https://artificialanalysis.ai/providers/modal",
             "detail_label": "Provider details"
           },
           {
             "rank": 8,
             "provider": "DeepInfra",
-            "model": "MiMo-V2.6-Pro",
-            "value": 46.324207,
+            "model": "Kimi K3.1 Pro",
+            "value": 46.553634,
             "detail_url": "https://artificialanalysis.ai/providers/deepinfra",
             "detail_label": "Provider details"
           },
           {
             "rank": 9,
-            "provider": "Novita",
-            "model": "MiMo-V2.6-Pro",
-            "value": 46.324207,
-            "detail_url": "https://artificialanalysis.ai/providers/novita",
+            "provider": "Makora",
+            "model": "Kimi K3.1 Pro",
+            "value": 46.553634,
+            "detail_url": "https://artificialanalysis.ai/providers/makora",
             "detail_label": "Provider details"
           },
           {
             "rank": 10,
-            "provider": "Xiaomi",
-            "model": "MiMo-V2.6-Pro",
-            "value": 46.324207,
-            "detail_url": "https://artificialanalysis.ai/providers/xiaomi",
+            "provider": "Baseten",
+            "model": "Kimi K3.1 Pro",
+            "value": 46.553634,
+            "detail_url": "https://artificialanalysis.ai/providers/baseten",
             "detail_label": "Provider details"
           },
           {
             "rank": 11,
-            "provider": "GMI",
-            "model": "MiMo-V2.6-Pro (BF16)",
-            "value": 46.324207,
-            "detail_url": "https://artificialanalysis.ai/providers/gmi",
+            "provider": "Fireworks",
+            "model": "Kimi K3.1 Pro",
+            "value": 46.553634,
+            "detail_url": "https://artificialanalysis.ai/providers/fireworks",
             "detail_label": "Provider details"
           },
           {
             "rank": 12,
-            "provider": "PrimaLabs",
-            "model": "MiMo-V2.6-Pro",
-            "value": 46.324207,
-            "detail_url": "https://artificialanalysis.ai/providers/primalabs",
+            "provider": "Databricks",
+            "model": "Kimi K3.1 Pro",
+            "value": 46.553634,
+            "detail_url": "https://artificialanalysis.ai/providers/databricks",
             "detail_label": "Provider details"
           },
           {
             "rank": 13,
-            "provider": "Alibaba Cloud",
-            "model": "Qwen3.8 Max (0902)",
-            "value": 45.415208,
-            "detail_url": "https://artificialanalysis.ai/providers/alibaba_cloud",
+            "provider": "SiliconFlow",
+            "model": "Kimi K3.1 Pro",
+            "value": 46.553634,
+            "detail_url": "https://artificialanalysis.ai/providers/siliconflow",
             "detail_label": "Provider details"
           },
           {
             "rank": 14,
-            "provider": "Fireworks",
-            "model": "DeepSeek V4.1 Flash 1017 (max)",
-            "value": 45.096505,
-            "detail_url": "https://artificialanalysis.ai/providers/fireworks",
+            "provider": "Wafer",
+            "model": "Kimi K3.1 Pro",
+            "value": 46.553634,
+            "detail_url": "https://artificialanalysis.ai/providers/wafer",
             "detail_label": "Provider details"
           },
           {
             "rank": 15,
             "provider": "Parasail",
-            "model": "DeepSeek V4.1 Flash 1017 (max)",
-            "value": 45.096505,
+            "model": "Kimi K3.1 Pro",
+            "value": 46.553634,
             "detail_url": "https://artificialanalysis.ai/providers/parasail",
             "detail_label": "Provider details"
           },
           {
             "rank": 16,
-            "provider": "Baseten",
-            "model": "DeepSeek V4.1 Flash 1017 (max)",
-            "value": 45.096505,
-            "detail_url": "https://artificialanalysis.ai/providers/baseten",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 17,
-            "provider": "DeepSeek",
-            "model": "DeepSeek V4.1 Flash 1017 (max)",
-            "value": 45.096505,
-            "detail_url": "https://artificialanalysis.ai/providers/deepseek",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 18,
-            "provider": "Together AI",
-            "model": "GLM-5.3 (max)",
-            "value": 44.777392,
-            "detail_url": "https://artificialanalysis.ai/providers/togetherai",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 19,
-            "provider": "Modal",
-            "model": "GLM-5.3 (max)",
-            "value": 44.777392,
-            "detail_url": "https://artificialanalysis.ai/providers/modal",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 20,
-            "provider": "Databricks",
-            "model": "GLM-5.3 (max)",
-            "value": 44.777392,
-            "detail_url": "https://artificialanalysis.ai/providers/databricks",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 21,
             "provider": "Nebius",
-            "model": "GLM-5.3 (max) (FP4)",
-            "value": 44.777392,
+            "model": "Kimi K3.1 Pro",
+            "value": 46.553634,
             "detail_url": "https://artificialanalysis.ai/providers/nebius",
             "detail_label": "Provider details"
           },
           {
-            "rank": 22,
+            "rank": 17,
             "provider": "DigitalOcean",
-            "model": "GLM-5.3 (max)",
-            "value": 44.777392,
+            "model": "Kimi K3.1 Pro",
+            "value": 46.553634,
             "detail_url": "https://artificialanalysis.ai/providers/digitalocean",
             "detail_label": "Provider details"
           },
           {
+            "rank": 18,
+            "provider": "Inco",
+            "model": "Kimi K3.1 Pro",
+            "value": 46.553634,
+            "detail_url": "https://artificialanalysis.ai/providers/inco",
+            "detail_label": "Provider details"
+          },
+          {
+            "rank": 19,
+            "provider": "LithosAI",
+            "model": "Kimi K3.1 Pro (ULTRA)",
+            "value": 46.553634,
+            "detail_url": "https://artificialanalysis.ai/providers/lithos-ai",
+            "detail_label": "Provider details"
+          },
+          {
+            "rank": 20,
+            "provider": "PrimaLabs",
+            "model": "Kimi K3.1 Pro",
+            "value": 46.553634,
+            "detail_url": "https://artificialanalysis.ai/providers/primalabs",
+            "detail_label": "Provider details"
+          },
+          {
+            "rank": 21,
+            "provider": "Verda",
+            "model": "Kimi K3.1 Pro",
+            "value": 46.553634,
+            "detail_url": "https://artificialanalysis.ai/providers/verda",
+            "detail_label": "Provider details"
+          },
+          {
+            "rank": 22,
+            "provider": "Kimi",
+            "model": "Kimi K3.1 Pro",
+            "value": 46.553634,
+            "detail_url": "https://artificialanalysis.ai/providers/kimi",
+            "detail_label": "Provider details"
+          },
+          {
             "rank": 23,
-            "provider": "Makora",
-            "model": "GLM-5.3 (max)",
-            "value": 44.777392,
-            "detail_url": "https://artificialanalysis.ai/providers/makora",
+            "provider": "Systalyze",
+            "model": "Kimi K3.1 Pro",
+            "value": 46.553634,
+            "detail_url": "https://artificialanalysis.ai/providers/systalyze",
             "detail_label": "Provider details"
           },
           {
             "rank": 24,
-            "provider": "Zai",
-            "model": "GLM-5.3 (max)",
-            "value": 44.777392,
-            "detail_url": "https://artificialanalysis.ai/providers/zai",
+            "provider": "Meta",
+            "model": "Muse Wonder (max)",
+            "value": 43.726338,
+            "detail_url": "https://artificialanalysis.ai/providers/meta",
             "detail_label": "Provider details"
           },
           {
             "rank": 25,
-            "provider": "Wafer",
-            "model": "GLM-5.3 (max)",
-            "value": 44.777392,
-            "detail_url": "https://artificialanalysis.ai/providers/wafer",
+            "provider": "Alibaba Cloud",
+            "model": "Qwen4 Max",
+            "value": 42.790444,
+            "detail_url": "https://artificialanalysis.ai/providers/alibaba_cloud",
             "detail_label": "Provider details"
           }
         ]
@@ -1309,18 +1455,18 @@
           },
           {
             "rank": 6,
-            "provider": "DeepInfra",
-            "model": "Gemma 4 E4B (non-reasoning)",
-            "value": 0.04,
-            "detail_url": "https://artificialanalysis.ai/providers/deepinfra",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 7,
             "provider": "CoreWeave",
             "model": "gpt-oss-20b (low)",
             "value": 0.055,
             "detail_url": "https://artificialanalysis.ai/providers/coreweave",
+            "detail_label": "Provider details"
+          },
+          {
+            "rank": 7,
+            "provider": "DeepInfra",
+            "model": "gpt-oss-20b (high)",
+            "value": 0.0575,
+            "detail_url": "https://artificialanalysis.ai/providers/deepinfra",
             "detail_label": "Provider details"
           },
           {
@@ -1341,22 +1487,14 @@
           },
           {
             "rank": 10,
-            "provider": "Fireworks",
-            "model": "Nemotron 3.5 Lightning (BF16)",
+            "provider": "Wafer",
+            "model": "GLM-5.3-Flash (max)",
             "value": 0.0875,
-            "detail_url": "https://artificialanalysis.ai/providers/fireworks",
+            "detail_url": "https://artificialanalysis.ai/providers/wafer",
             "detail_label": "Provider details"
           },
           {
             "rank": 11,
-            "provider": "Novita",
-            "model": "Nemotron 3 Nano (non-reasoning) (FP4)",
-            "value": 0.0875,
-            "detail_url": "https://artificialanalysis.ai/providers/novita",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 12,
             "provider": "Crusoe",
             "model": "Nemotron 3 Nano (non-reasoning) (FP8)",
             "value": 0.0875,
@@ -1364,7 +1502,7 @@
             "detail_label": "Provider details"
           },
           {
-            "rank": 13,
+            "rank": 12,
             "provider": "OpenAI",
             "model": "GPT-6 Luna (max) (Flex)",
             "value": 0.1,
@@ -1372,7 +1510,7 @@
             "detail_label": "Provider details"
           },
           {
-            "rank": 14,
+            "rank": 13,
             "provider": "Mistral",
             "model": "Ministral 3 3B",
             "value": 0.1,
@@ -1380,11 +1518,19 @@
             "detail_label": "Provider details"
           },
           {
-            "rank": 15,
+            "rank": 14,
             "provider": "Nebius",
             "model": "Nemotron 3.5 Lightning (BF16)",
             "value": 0.105,
             "detail_url": "https://artificialanalysis.ai/providers/nebius",
+            "detail_label": "Provider details"
+          },
+          {
+            "rank": 15,
+            "provider": "Liquid AI",
+            "model": "LFM3-1.7B",
+            "value": 0.11,
+            "detail_url": "https://artificialanalysis.ai/providers/liquid-ai",
             "detail_label": "Provider details"
           },
           {
@@ -1397,14 +1543,30 @@
           },
           {
             "rank": 17,
-            "provider": "Public AI",
-            "model": "Apertus 8B Instruct",
-            "value": 0.125,
-            "detail_url": "https://artificialanalysis.ai/providers/public-ai",
+            "provider": "GMI",
+            "model": "GLM-5.3-Flash (max)",
+            "value": 0.11875,
+            "detail_url": "https://artificialanalysis.ai/providers/gmi",
             "detail_label": "Provider details"
           },
           {
             "rank": 18,
+            "provider": "Reka AI",
+            "model": "Reka Flash 3",
+            "value": 0.125,
+            "detail_url": "https://artificialanalysis.ai/providers/reka-ai",
+            "detail_label": "Provider details"
+          },
+          {
+            "rank": 19,
+            "provider": "Bitdeer AI",
+            "model": "GLM-5.3-Flash (max)",
+            "value": 0.130625,
+            "detail_url": "https://artificialanalysis.ai/providers/bitdeer",
+            "detail_label": "Provider details"
+          },
+          {
+            "rank": 20,
             "provider": "Groq",
             "model": "gpt-oss-20b (low)",
             "value": 0.13125,
@@ -1412,7 +1574,7 @@
             "detail_label": "Provider details"
           },
           {
-            "rank": 19,
+            "rank": 21,
             "provider": "Microsoft Azure",
             "model": "Phi-4 Mini",
             "value": 0.13125,
@@ -1420,51 +1582,35 @@
             "detail_label": "Provider details"
           },
           {
-            "rank": 20,
-            "provider": "GMI",
-            "model": "GLM-5.3-Flash",
-            "value": 0.1425,
-            "detail_url": "https://artificialanalysis.ai/providers/gmi",
+            "rank": 22,
+            "provider": "Zyphra",
+            "model": "GLM-5.3-Flash (max) (FP4)",
+            "value": 0.13125,
+            "detail_url": "https://artificialanalysis.ai/providers/zyphra",
             "detail_label": "Provider details"
           },
           {
-            "rank": 21,
+            "rank": 23,
             "provider": "Makora",
             "model": "Gemma 4 26B A4B",
-            "value": 0.145,
+            "value": 0.1375,
             "detail_url": "https://artificialanalysis.ai/providers/makora",
             "detail_label": "Provider details"
           },
           {
-            "rank": 22,
+            "rank": 24,
             "provider": "Agnes AI",
-            "model": "Agnes 2.5 Pro Beta",
+            "model": "Agnes 2.5 Pro Theta",
             "value": 0.15,
             "detail_url": "https://artificialanalysis.ai/providers/agnes-ng",
             "detail_label": "Provider details"
           },
           {
-            "rank": 23,
-            "provider": "Xiaomi",
-            "model": "MiMo-V2.6-Flash",
-            "value": 0.175,
-            "detail_url": "https://artificialanalysis.ai/providers/xiaomi",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 24,
-            "provider": "Upstage",
-            "model": "Solar Mini 4",
-            "value": 0.175,
-            "detail_url": "https://artificialanalysis.ai/providers/upstage",
-            "detail_label": "Provider details"
-          },
-          {
             "rank": 25,
-            "provider": "Systalyze",
-            "model": "Gemma 4 26B A4B",
-            "value": 0.175,
-            "detail_url": "https://artificialanalysis.ai/providers/systalyze",
+            "provider": "Multiverse Computing",
+            "model": "Quasar 1.2 358B (max)",
+            "value": 0.165,
+            "detail_url": "https://artificialanalysis.ai/providers/multiverse-computing",
             "detail_label": "Provider details"
           }
         ]
@@ -1476,202 +1622,202 @@
         "rows": [
           {
             "rank": 1,
-            "provider": "Crusoe",
-            "model": "Nemotron 3 Nano (non-reasoning) (FP8)",
-            "value": 0.275406,
-            "detail_url": "https://artificialanalysis.ai/providers/crusoe",
+            "provider": "Cohere",
+            "model": "Tiny Aya Global",
+            "value": 0.199913,
+            "detail_url": "https://artificialanalysis.ai/providers/cohere",
             "detail_label": "Provider details"
           },
           {
             "rank": 2,
-            "provider": "Modular",
-            "model": "Gemma 4 31B (non-reasoning) (NVFP4)",
-            "value": 0.391846,
-            "detail_url": "https://artificialanalysis.ai/providers/modular",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 3,
             "provider": "Baseten",
-            "model": "DeepSeek V4.1 Flash (non-reasoning) (FAST)",
-            "value": 0.414947,
+            "model": "gpt-oss-120b (low)",
+            "value": 0.496094,
             "detail_url": "https://artificialanalysis.ai/providers/baseten",
             "detail_label": "Provider details"
           },
           {
-            "rank": 4,
-            "provider": "LithosAI",
-            "model": "DeepSeek V4.1 Flash (non-reasoning) (ULTRA CHAT)",
-            "value": 0.464589,
-            "detail_url": "https://artificialanalysis.ai/providers/lithos-ai",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 5,
-            "provider": "PrimaLabs",
-            "model": "DeepSeek V4.1 Flash (non-reasoning)",
-            "value": 0.507622,
-            "detail_url": "https://artificialanalysis.ai/providers/primalabs",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 6,
-            "provider": "Amazon Bedrock",
-            "model": "GPT-5.6 Terra (non-reasoning)",
-            "value": 0.523751,
-            "detail_url": "https://artificialanalysis.ai/providers/amazon_bedrock",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 7,
-            "provider": "Celeris",
-            "model": "Celeris-1",
-            "value": 0.537496,
-            "detail_url": "https://artificialanalysis.ai/providers/celeris",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 8,
-            "provider": "DeepInfra",
-            "model": "Nemotron 3 Nano (non-reasoning)",
-            "value": 0.540378,
-            "detail_url": "https://artificialanalysis.ai/providers/deepinfra",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 9,
-            "provider": "Mistral",
-            "model": "Ministral 3 3B",
-            "value": 0.61384,
-            "detail_url": "https://artificialanalysis.ai/providers/mistral",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 10,
-            "provider": "Makora",
-            "model": "Gemma 4 26B A4B (non-reasoning)",
-            "value": 0.634016,
-            "detail_url": "https://artificialanalysis.ai/providers/makora",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 11,
-            "provider": "Modal",
-            "model": "DeepSeek V4.1 Flash (non-reasoning)",
-            "value": 0.646567,
-            "detail_url": "https://artificialanalysis.ai/providers/modal",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 12,
-            "provider": "Together AI",
-            "model": "Qwen3.5 9B (non-reasoning) (FP8)",
-            "value": 0.684157,
-            "detail_url": "https://artificialanalysis.ai/providers/togetherai",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 13,
-            "provider": "Google",
-            "model": "Llama 4 Scout Vertex",
-            "value": 0.69381,
-            "detail_url": "https://artificialanalysis.ai/providers/google",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 14,
-            "provider": "CoreWeave",
-            "model": "Gemma 4 26B A4B (non-reasoning)",
-            "value": 0.739787,
-            "detail_url": "https://artificialanalysis.ai/providers/coreweave",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 15,
-            "provider": "OpenAI",
-            "model": "GPT-5.6 Terra (non-reasoning)",
-            "value": 0.764378,
-            "detail_url": "https://artificialanalysis.ai/providers/openai",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 16,
-            "provider": "DigitalOcean",
-            "model": "DeepSeek V4.1 Flash (non-reasoning)",
-            "value": 0.768614,
-            "detail_url": "https://artificialanalysis.ai/providers/digitalocean",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 17,
+            "rank": 3,
             "provider": "Microsoft Azure",
-            "model": "Phi-4 Mini",
-            "value": 0.815784,
+            "model": "Phi-4 Multimodal",
+            "value": 0.506847,
             "detail_url": "https://artificialanalysis.ai/providers/azure",
             "detail_label": "Provider details"
           },
           {
-            "rank": 18,
+            "rank": 4,
+            "provider": "DeepInfra",
+            "model": "Phi-4",
+            "value": 0.637766,
+            "detail_url": "https://artificialanalysis.ai/providers/deepinfra",
+            "detail_label": "Provider details"
+          },
+          {
+            "rank": 5,
+            "provider": "Inco",
+            "model": "DeepSeek V4.1 Flash 1017 (non-reasoning) (FAST)",
+            "value": 0.671796,
+            "detail_url": "https://artificialanalysis.ai/providers/inco",
+            "detail_label": "Provider details"
+          },
+          {
+            "rank": 6,
+            "provider": "Celeris",
+            "model": "Celeris-1",
+            "value": 0.731187,
+            "detail_url": "https://artificialanalysis.ai/providers/celeris",
+            "detail_label": "Provider details"
+          },
+          {
+            "rank": 7,
+            "provider": "CoreWeave",
+            "model": "DeepSeek V4.1 Flash 1017 (non-reasoning)",
+            "value": 0.820228,
+            "detail_url": "https://artificialanalysis.ai/providers/coreweave",
+            "detail_label": "Provider details"
+          },
+          {
+            "rank": 8,
+            "provider": "Crusoe",
+            "model": "Nemotron 3 Nano (non-reasoning) (FP8)",
+            "value": 0.840727,
+            "detail_url": "https://artificialanalysis.ai/providers/crusoe",
+            "detail_label": "Provider details"
+          },
+          {
+            "rank": 9,
+            "provider": "Nebius",
+            "model": "Qwen3.8 27B (non-reasoning) (FP4)",
+            "value": 0.878331,
+            "detail_url": "https://artificialanalysis.ai/providers/nebius",
+            "detail_label": "Provider details"
+          },
+          {
+            "rank": 10,
             "provider": "Scaleway",
-            "model": "Gemma 4 26B A4B (non-reasoning)",
-            "value": 0.839104,
+            "model": "Llama 3.3 70B",
+            "value": 0.880656,
             "detail_url": "https://artificialanalysis.ai/providers/scaleway",
             "detail_label": "Provider details"
           },
           {
-            "rank": 19,
-            "provider": "Multiverse Computing",
-            "model": "Qwen3.8 27B (non-reasoning)",
-            "value": 0.870621,
-            "detail_url": "https://artificialanalysis.ai/providers/multiverse-computing",
+            "rank": 11,
+            "provider": "Cerebras",
+            "model": "gpt-oss-120b (low)",
+            "value": 0.911682,
+            "detail_url": "https://artificialanalysis.ai/providers/cerebras",
             "detail_label": "Provider details"
           },
           {
-            "rank": 20,
+            "rank": 12,
+            "provider": "Google",
+            "model": "Llama 4 Scout Vertex",
+            "value": 0.936016,
+            "detail_url": "https://artificialanalysis.ai/providers/google",
+            "detail_label": "Provider details"
+          },
+          {
+            "rank": 13,
+            "provider": "DeepSeek",
+            "model": "DeepSeek V4.1 Flash 1017 (non-reasoning)",
+            "value": 0.951021,
+            "detail_url": "https://artificialanalysis.ai/providers/deepseek",
+            "detail_label": "Provider details"
+          },
+          {
+            "rank": 14,
+            "provider": "Modular",
+            "model": "Gemma 4 31B (non-reasoning) (NVFP4)",
+            "value": 0.973326,
+            "detail_url": "https://artificialanalysis.ai/providers/modular",
+            "detail_label": "Provider details"
+          },
+          {
+            "rank": 15,
+            "provider": "Modal",
+            "model": "DeepSeek V4.1 Flash 1017 (non-reasoning)",
+            "value": 1.009452,
+            "detail_url": "https://artificialanalysis.ai/providers/modal",
+            "detail_label": "Provider details"
+          },
+          {
+            "rank": 16,
             "provider": "Parasail",
-            "model": "Qwen3 Next 80B A3B",
-            "value": 0.883017,
+            "model": "Qwen3.6 35B A3B (non-reasoning) (FP8)",
+            "value": 1.039422,
             "detail_url": "https://artificialanalysis.ai/providers/parasail",
             "detail_label": "Provider details"
           },
           {
-            "rank": 21,
-            "provider": "Systalyze",
-            "model": "Gemma 4 26B A4B (non-reasoning)",
-            "value": 0.917801,
-            "detail_url": "https://artificialanalysis.ai/providers/systalyze",
+            "rank": 17,
+            "provider": "Amazon Bedrock",
+            "model": "Llama 4 Maverick",
+            "value": 1.088923,
+            "detail_url": "https://artificialanalysis.ai/providers/amazon_bedrock",
             "detail_label": "Provider details"
           },
           {
-            "rank": 22,
-            "provider": "Anthropic",
-            "model": "Claude Sonnet 5.5 (low with fallback)",
-            "value": 0.961041,
-            "detail_url": "https://artificialanalysis.ai/providers/anthropic",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 23,
+            "rank": 18,
             "provider": "Groq",
-            "model": "Llama 3.3 70B",
-            "value": 0.993682,
+            "model": "gpt-oss-120b (low)",
+            "value": 1.094494,
             "detail_url": "https://artificialanalysis.ai/providers/groq",
             "detail_label": "Provider details"
           },
           {
-            "rank": 24,
+            "rank": 19,
+            "provider": "Wafer",
+            "model": "Qwen3.8 27B (non-reasoning)",
+            "value": 1.129714,
+            "detail_url": "https://artificialanalysis.ai/providers/wafer",
+            "detail_label": "Provider details"
+          },
+          {
+            "rank": 20,
+            "provider": "Alibaba Cloud",
+            "model": "Qwen3 Omni 30B A3B",
+            "value": 1.231716,
+            "detail_url": "https://artificialanalysis.ai/providers/alibaba_cloud",
+            "detail_label": "Provider details"
+          },
+          {
+            "rank": 21,
+            "provider": "Together AI",
+            "model": "Qwen3.5 9B (non-reasoning) (FP8)",
+            "value": 1.31149,
+            "detail_url": "https://artificialanalysis.ai/providers/togetherai",
+            "detail_label": "Provider details"
+          },
+          {
+            "rank": 22,
             "provider": "Databricks",
             "model": "Qwen3 Next 80B A3B",
-            "value": 1.003747,
+            "value": 1.382142,
             "detail_url": "https://artificialanalysis.ai/providers/databricks",
             "detail_label": "Provider details"
           },
           {
+            "rank": 23,
+            "provider": "Verda",
+            "model": "DeepSeek V4.1 Flash 1017 (non-reasoning)",
+            "value": 1.387664,
+            "detail_url": "https://artificialanalysis.ai/providers/verda",
+            "detail_label": "Provider details"
+          },
+          {
+            "rank": 24,
+            "provider": "OpenAI",
+            "model": "GPT-6 Luna (non-reasoning)",
+            "value": 1.422208,
+            "detail_url": "https://artificialanalysis.ai/providers/openai",
+            "detail_label": "Provider details"
+          },
+          {
             "rank": 25,
-            "provider": "Novita",
-            "model": "Nemotron 3 Nano (non-reasoning) (FP4)",
-            "value": 1.021891,
-            "detail_url": "https://artificialanalysis.ai/providers/novita",
+            "provider": "Multiverse Computing",
+            "model": "Qwen3.8 27B (non-reasoning)",
+            "value": 1.663668,
+            "detail_url": "https://artificialanalysis.ai/providers/multiverse-computing",
             "detail_label": "Provider details"
           }
         ]
@@ -1707,30 +1853,14 @@
           },
           {
             "rank": 4,
-            "provider": "DeepInfra",
-            "model": "Llama 4 Maverick (FP8)",
-            "value": 1048576.0,
-            "detail_url": "https://artificialanalysis.ai/providers/deepinfra",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 5,
-            "provider": "SiliconFlow",
-            "model": "DeepSeek V4 Pro 0813 (max)",
-            "value": 1048576.0,
-            "detail_url": "https://artificialanalysis.ai/providers/siliconflow",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 6,
             "provider": "Together AI",
-            "model": "GLM-5.3-Flash",
+            "model": "GLM-5.3-Flash (max)",
             "value": 1048576.0,
             "detail_url": "https://artificialanalysis.ai/providers/togetherai",
             "detail_label": "Provider details"
           },
           {
-            "rank": 7,
+            "rank": 5,
             "provider": "Modal",
             "model": "Inkling (xhigh) (NVFP4)",
             "value": 1048576.0,
@@ -1738,39 +1868,23 @@
             "detail_label": "Provider details"
           },
           {
-            "rank": 8,
-            "provider": "Fireworks",
-            "model": "Inkling (xhigh)",
-            "value": 1048576.0,
-            "detail_url": "https://artificialanalysis.ai/providers/fireworks",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 9,
+            "rank": 6,
             "provider": "Parasail",
-            "model": "Llama 4 Maverick (FP8)",
+            "model": "Kimi K3.1 Pro",
             "value": 1048576.0,
             "detail_url": "https://artificialanalysis.ai/providers/parasail",
             "detail_label": "Provider details"
           },
           {
-            "rank": 10,
-            "provider": "Novita",
-            "model": "GLM-5.3-Flash",
+            "rank": 7,
+            "provider": "DeepInfra",
+            "model": "Kimi K3.1 Pro",
             "value": 1048576.0,
-            "detail_url": "https://artificialanalysis.ai/providers/novita",
+            "detail_url": "https://artificialanalysis.ai/providers/deepinfra",
             "detail_label": "Provider details"
           },
           {
-            "rank": 11,
-            "provider": "DigitalOcean",
-            "model": "GLM-5.3-Flash",
-            "value": 1048576.0,
-            "detail_url": "https://artificialanalysis.ai/providers/digitalocean",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 12,
+            "rank": 8,
             "provider": "GMI",
             "model": "MiniMax-M3",
             "value": 1048576.0,
@@ -1778,7 +1892,7 @@
             "detail_label": "Provider details"
           },
           {
-            "rank": 13,
+            "rank": 9,
             "provider": "Makora",
             "model": "MiMo-V2.6-Flash",
             "value": 1048576.0,
@@ -1786,7 +1900,7 @@
             "detail_label": "Provider details"
           },
           {
-            "rank": 14,
+            "rank": 10,
             "provider": "CoreWeave",
             "model": "Beam 1.0 (NVFP4)",
             "value": 1048576.0,
@@ -1794,15 +1908,15 @@
             "detail_label": "Provider details"
           },
           {
-            "rank": 15,
-            "provider": "Microsoft Azure",
-            "model": "GPT-6.1 Sol (max)",
+            "rank": 11,
+            "provider": "Zyphra",
+            "model": "GLM-5.3-Flash (max)",
             "value": 1048576.0,
-            "detail_url": "https://artificialanalysis.ai/providers/azure",
+            "detail_url": "https://artificialanalysis.ai/providers/zyphra",
             "detail_label": "Provider details"
           },
           {
-            "rank": 16,
+            "rank": 12,
             "provider": "Baseten",
             "model": "Muse Spark Open (xhigh)",
             "value": 1048576.0,
@@ -1810,47 +1924,87 @@
             "detail_label": "Provider details"
           },
           {
+            "rank": 13,
+            "provider": "Novita",
+            "model": "GLM-5.3-Flash (max)",
+            "value": 1048576.0,
+            "detail_url": "https://artificialanalysis.ai/providers/novita",
+            "detail_label": "Provider details"
+          },
+          {
+            "rank": 14,
+            "provider": "Fireworks",
+            "model": "GLM-5.3-Flash (max)",
+            "value": 1048576.0,
+            "detail_url": "https://artificialanalysis.ai/providers/fireworks",
+            "detail_label": "Provider details"
+          },
+          {
+            "rank": 15,
+            "provider": "Databricks",
+            "model": "Kimi K3.1 Pro",
+            "value": 1048576.0,
+            "detail_url": "https://artificialanalysis.ai/providers/databricks",
+            "detail_label": "Provider details"
+          },
+          {
+            "rank": 16,
+            "provider": "SiliconFlow",
+            "model": "DeepSeek V4 Pro 0813 (max)",
+            "value": 1048576.0,
+            "detail_url": "https://artificialanalysis.ai/providers/siliconflow",
+            "detail_label": "Provider details"
+          },
+          {
             "rank": 17,
             "provider": "Wafer",
-            "model": "DeepSeek V4.1 Flash (max)",
+            "model": "Kimi K3.1 Pro",
             "value": 1048576.0,
             "detail_url": "https://artificialanalysis.ai/providers/wafer",
             "detail_label": "Provider details"
           },
           {
             "rank": 18,
+            "provider": "DigitalOcean",
+            "model": "GLM-5.3-Flash (max)",
+            "value": 1048576.0,
+            "detail_url": "https://artificialanalysis.ai/providers/digitalocean",
+            "detail_label": "Provider details"
+          },
+          {
+            "rank": 19,
             "provider": "Crusoe",
-            "model": "GLM-5.3-Flash (FP4)",
+            "model": "GLM-5.3-Flash (max) (FP4)",
             "value": 1048576.0,
             "detail_url": "https://artificialanalysis.ai/providers/crusoe",
             "detail_label": "Provider details"
           },
           {
-            "rank": 19,
+            "rank": 20,
             "provider": "Inco",
-            "model": "MiniMax-M3 (FAST)",
+            "model": "DeepSeek V4.1 Flash 1017 (non-reasoning) (FAST)",
             "value": 1048576.0,
             "detail_url": "https://artificialanalysis.ai/providers/inco",
             "detail_label": "Provider details"
           },
           {
-            "rank": 20,
+            "rank": 21,
             "provider": "LithosAI",
-            "model": "GLM-5.3-Flash (FP4)",
+            "model": "GLM-5.3-Flash (max) (FP4)",
             "value": 1048576.0,
             "detail_url": "https://artificialanalysis.ai/providers/lithos-ai",
             "detail_label": "Provider details"
           },
           {
-            "rank": 21,
+            "rank": 22,
             "provider": "PrimaLabs",
-            "model": "GLM-5.3-Flash",
+            "model": "MiMo-V2.6-Pro",
             "value": 1048576.0,
             "detail_url": "https://artificialanalysis.ai/providers/primalabs",
             "detail_label": "Provider details"
           },
           {
-            "rank": 22,
+            "rank": 23,
             "provider": "Modular",
             "model": "GLM-5.3 (max)",
             "value": 1048576.0,
@@ -1858,27 +2012,19 @@
             "detail_label": "Provider details"
           },
           {
-            "rank": 23,
-            "provider": "SambaNova",
-            "model": "MiniMax-M3",
-            "value": 1048576.0,
-            "detail_url": "https://artificialanalysis.ai/providers/sambanova",
-            "detail_label": "Provider details"
-          },
-          {
             "rank": 24,
-            "provider": "Kimi",
-            "model": "Kimi K3 (low)",
+            "provider": "Meta",
+            "model": "Muse Wonder (high)",
             "value": 1048576.0,
-            "detail_url": "https://artificialanalysis.ai/providers/kimi",
+            "detail_url": "https://artificialanalysis.ai/providers/meta",
             "detail_label": "Provider details"
           },
           {
             "rank": 25,
-            "provider": "Systalyze",
+            "provider": "DeepSeek",
             "model": "DeepSeek V4 Pro 0813 (max)",
             "value": 1048576.0,
-            "detail_url": "https://artificialanalysis.ai/providers/systalyze",
+            "detail_url": "https://artificialanalysis.ai/providers/deepseek",
             "detail_label": "Provider details"
           }
         ]
@@ -1889,7 +2035,7 @@
     "note": "Lines start in 2021 and combine curated source-backed historical records with the latest Artificial Analysis model metadata. Model size tracks the largest open-weight/open-access LLM by total disclosed parameters for each year, so sparse MoE and dense models are not quality-equivalent. Output-token price uses public USD text-token API prices and excludes tool-call, image, audio, video, and subscription pricing.",
     "source_url": "https://artificialanalysis.ai/models",
     "source_label": "Artificial Analysis models",
-    "generated_at_pretty": "October 19, 2026",
+    "generated_at_pretty": "December 1, 2026",
     "start_date": "2021-01-01",
     "end_date": "2026-12-31",
     "default_metric": "model_size",
@@ -2045,7 +2191,7 @@
             "year": 2025
           },
           {
-            "date": "2026-12-31",
+            "date": "2026-12-01",
             "vendor": "OpenAI",
             "model": "o1-pro",
             "short_label": "o1-pro",

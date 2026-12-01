@@ -8,6 +8,7 @@ import hashlib
 import html as html_lib
 import json
 import re
+from collections.abc import Iterator
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
@@ -317,7 +318,7 @@ def fetch_models_from_json_ld(html: str) -> list[dict[str, Any]]:
     return list(merged.values())
 
 
-def fetch_models_from_manifest(html: str) -> list[dict[str, Any]] | None:
+def manifest_payloads(html: str) -> Iterator[Any]:
     decoder = json.JSONDecoder()
     flight_parts = []
     for match in re.finditer(r"self\.__next_f\.push\(", html):
@@ -342,7 +343,11 @@ def fetch_models_from_manifest(html: str) -> list[dict[str, Any]] | None:
             payload = json.loads(gzip.decompress(decoded))
         else:
             payload = response.json()
-        # A separate manifest contains provider endpoints, not model rankings.
+        yield payload
+
+
+def fetch_models_from_manifest(html: str) -> list[dict[str, Any]] | None:
+    for payload in manifest_payloads(html):
         if not isinstance(payload, dict) or "models" not in payload:
             continue
         if not isinstance(payload["models"], list) or not payload["models"]:
@@ -358,7 +363,9 @@ def fetch_models_from_manifest(html: str) -> list[dict[str, Any]] | None:
                 "model_creators": model["creator"],
                 "intelligence_index": model.get("intelligenceIndex"),
                 "timescaleData": {
-                    "median_output_speed": (model.get("timescaleData") or {}).get("medianOutputSpeed")
+                    "median_output_speed": (model.get("headline") or {}).get(
+                        "outputSpeed", (model.get("timescaleData") or {}).get("medianOutputSpeed")
+                    )
                 },
                 "price_1m_input_tokens": input_price,
                 "price_1m_output_tokens": output_price,
@@ -438,9 +445,8 @@ def upsert_api_rows(data: dict[str, Any]) -> None:
                 and row.get("product") in ("GLM-5", "GLM-5.2"))
     ]
 
-    qwen_anchor = ("Qwen / Alibaba Cloud", "qwen3.8-max")
-    if not any((row.get("vendor"), row.get("product")) == qwen_anchor for row in rows):
-        qwen_anchor = ("Qwen / Alibaba Cloud", "qwen3-max")
+    qwen_anchor = next(((row["vendor"], row["product"]) for row in reversed(rows)
+                        if row.get("vendor") == "Qwen / Alibaba Cloud"), ("", ""))
     replace_or_insert(qwen_anchor, glm_row)
     data["api_pricing"] = rows
 
@@ -609,7 +615,9 @@ def build_scale_price_frontier(models: list[dict[str, Any]]) -> dict[str, Any]:
             start_year = int(FRONTIER_START_DATE[:4])
             end_year = int(FRONTIER_END_DATE[:4])
             for year in range(start_year, end_year + 1):
-                year_end = f"{year}-12-31"
+                year_end = min(f"{year}-12-31", now_utc().date().isoformat())
+                if int(year_end[:4]) < year:
+                    break
                 candidates = [row for row in rows if row["date"] <= year_end]
                 if not candidates:
                     continue
@@ -678,6 +686,13 @@ def build_scale_price_frontier(models: list[dict[str, Any]]) -> dict[str, Any]:
 
 def fetch_provider_rows() -> tuple[list[dict[str, Any]], bool]:
     html = fetch_text(PROVIDERS_URL)
+    for payload in manifest_payloads(html):
+        if isinstance(payload, list) and payload and all(
+            isinstance(row, dict) and isinstance(row.get("host"), dict)
+            and isinstance(row.get("model"), dict) and "pricing" in row
+            for row in payload
+        ):
+            return payload, True
     try:
         return decode_embedded_array(html, '\\"hostsModels\\":[{\\"id\\"'), False
     except ValueError:
@@ -775,9 +790,8 @@ def build_provider_leaderboard(
             performance = row.get("performance")
             if not isinstance(performance, dict):
                 return None
-            return performance.get(
-                "medianTimeToFirstAnswerTokenSeconds"
-            )
+            return performance.get("timeToFirstAnswerToken",
+                                   performance.get("medianTimeToFirstAnswerTokenSeconds"))
         return (row.get("timescaleData") or {}).get("median_time_to_first_chunk")
 
     def context_window(row: dict[str, Any]) -> Any:

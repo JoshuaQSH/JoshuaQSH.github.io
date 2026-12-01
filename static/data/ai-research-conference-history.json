@@ -1,5 +1,5 @@
 {
-  "reviewed_at": "2026-10-16",
+  "reviewed_at": "2026-12-01",
   "method": "Organizer-reported figures only. Null is an unverified or unpublished figure, never zero. Acceptance scope can vary between conferences and years; inspect scope before comparing ratios.",
   "fields": [
     {
@@ -1026,13 +1026,13 @@
     {
       "venue": "usenix-atc",
       "year": 2026,
-      "status": "unverified",
+      "status": "not-held",
       "submitted": null,
       "accepted": null,
       "submitted_source": null,
       "accepted_source": null,
       "scope": "No comparable organizer figure verified",
-      "status_source": null
+      "status_source": "https://www.usenix.org/blog/2025-usenix-annual-meeting-report"
     },
     {
       "venue": "eurosys",
@@ -1796,23 +1796,23 @@
     {
       "venue": "icml",
       "year": 2026,
-      "status": "unverified",
-      "submitted": null,
-      "accepted": null,
-      "submitted_source": null,
-      "accepted_source": null,
-      "scope": "No comparable organizer figure verified",
+      "status": "verified",
+      "submitted": 24661,
+      "accepted": 6552,
+      "submitted_source": "https://media.icml.cc/Conferences/ICML2026/ICML2026_Fact_Sheet.pdf",
+      "accepted_source": "https://media.icml.cc/Conferences/ICML2026/ICML2026_Fact_Sheet.pdf",
+      "scope": "main conference track, as reported in the organizers' conference fact sheet",
       "status_source": null
     },
     {
       "venue": "ijcai",
       "year": 2020,
-      "status": "unverified",
-      "submitted": null,
-      "accepted": null,
-      "submitted_source": null,
-      "accepted_source": null,
-      "scope": "No comparable organizer figure verified",
+      "status": "verified",
+      "submitted": 5680,
+      "accepted": 704,
+      "submitted_source": "https://www.ijcai.org/proceedings/2020/preface.pdf",
+      "accepted_source": "https://www.ijcai.org/proceedings/2020/preface.pdf",
+      "scope": "main paper selection, as reported in the IJCAI-PRICAI preface; excludes separately reported tracks",
       "status_source": null
     },
     {
@@ -1873,12 +1873,12 @@
     {
       "venue": "ijcai",
       "year": 2026,
-      "status": "unverified",
+      "status": "partial",
       "submitted": null,
-      "accepted": null,
+      "accepted": 694,
       "submitted_source": null,
-      "accepted_source": null,
-      "scope": "No comparable organizer figure verified",
+      "accepted_source": "https://2026.ijcai.org/accepted-papers/?ijtrack=main-track",
+      "scope": "IJCAI-ECAI accepted-papers list filtered to Main Track; excludes special tracks. No matching submission denominator verified.",
       "status_source": null
     },
     {
@@ -2191,6 +2191,57 @@
     }
   ],
   "awards": [
+    {
+      "venue": "SC",
+      "year": 2026,
+      "award": "Best Paper",
+      "title": "Sensor Placement for Tsunami Early Warning via Large-Scale Bayesian Optimal Experimental Design",
+      "field": "Scientific computing",
+      "topics": [
+        "experimental design",
+        "Bayesian inference",
+        "sensor placement"
+      ],
+      "source": "https://sc26.supercomputing.org/program/awards/"
+    },
+    {
+      "venue": "SC",
+      "year": 2026,
+      "award": "Best Student Paper",
+      "title": "Do We Need Tensor Cores for Stencil Computations?",
+      "field": "Computer architecture",
+      "topics": [
+        "tensor cores",
+        "stencil computations"
+      ],
+      "source": "https://sc26.supercomputing.org/program/awards/"
+    },
+    {
+      "venue": "ICML",
+      "year": 2026,
+      "award": "Outstanding Paper",
+      "title": "The Flexibility Trap: Rethinking the Value of Arbitrary Order in Diffusion Language Models",
+      "field": "Language models",
+      "topics": [
+        "diffusion models",
+        "LLMs",
+        "generation order"
+      ],
+      "source": "https://blog.icml.cc/2026/07/05/announcing-the-icml-2026-awards/"
+    },
+    {
+      "venue": "ICML",
+      "year": 2026,
+      "award": "Outstanding Paper",
+      "title": "High-Accuracy Sampling for Diffusion Models and Log-Concave Distributions",
+      "field": "Learning theory",
+      "topics": [
+        "diffusion models",
+        "sampling",
+        "log-concavity"
+      ],
+      "source": "https://blog.icml.cc/2026/07/05/announcing-the-icml-2026-awards/"
+    },
     {
       "venue": "NeurIPS",
       "year": 2025,
