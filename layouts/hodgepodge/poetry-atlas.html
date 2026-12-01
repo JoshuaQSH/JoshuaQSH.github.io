@@ -1,0 +1,54 @@
+{{ define "extra_head" }}
+<link rel="stylesheet" href="{{ "css/poetry-atlas-font.css" | relURL }}">
+<link rel="stylesheet" href="{{ "vendor/leaflet/leaflet.css" | relURL }}">
+<link rel="stylesheet" href="{{ "css/poetry-atlas.css" | relURL }}">
+{{ end }}
+{{ define "main" }}
+{{ $poems := .Site.Data.poetry_atlas }}
+<article class="atlas" id="poetry-atlas" lang="zh-Hans"
+  data-regions="{{ "data/poetry-provinces.json" | relURL }}" data-relief="{{ "images/poetry-atlas/relief.webp" | relURL }}">
+  <header class="atlas-heading">
+    <img src="{{ .Params.headerImage | relURL }}" alt="" width="1263" height="225">
+    <div class="atlas-heading-type"><span class="atlas-kicker" lang="en">A Poetry Atlas of China</span>
+      <h1>诗行山河 <span class="atlas-seal" aria-hidden="true">詩<br>圖</span></h1>
+      <p>{{ len $poems }} 篇古典诗词 <span>／</span> {{ len (uniq (apply $poems "index" "." "region")) }} 个地区</p>
+    </div>
+  </header>
+  <section class="atlas-work" id="atlas-work" aria-label="诗词地图与读诗">
+    <div class="atlas-tools">
+      <h2><span aria-hidden="true">◎</span> 舆图</h2>
+      <div><a href="#atlas-index">地名索引 ↓</a><button type="button" id="atlas-expand" aria-pressed="false">展开地图</button></div>
+    </div>
+    <div class="atlas-spread">
+      <div class="atlas-plate">
+        <div id="atlas-map" aria-label="中国诗词地形图"></div>
+        <div class="atlas-compass" aria-hidden="true">N<i></i></div>
+        <div class="atlas-map-tools"><button id="atlas-plus" type="button" aria-label="放大地图">+</button><button id="atlas-minus" type="button" aria-label="缩小地图">−</button><button id="atlas-home" type="button" title="全图" aria-label="返回全国视图">全图</button></div>
+        <p id="atlas-map-error" role="status" hidden>地图未能载入。可从地名索引选诗。</p>
+      </div>
+      <section class="atlas-reader" id="atlas-reader" aria-label="诗词与释读">
+        <div class="atlas-location-row"><div id="atlas-location"></div><button type="button" id="atlas-locate">地图定位</button></div>
+        <div id="atlas-poem" aria-live="polite" aria-atomic="true"></div>
+        <label class="atlas-city-picks" id="atlas-related" hidden><span id="atlas-city-label">同城诗词</span><select id="atlas-city-poems"></select></label>
+        <div class="atlas-reader-foot"><button type="button" id="atlas-prev" aria-label="上一篇">←</button>
+          <span id="atlas-page"></span><button type="button" id="atlas-next" aria-label="下一篇">→</button></div>
+      </section>
+    </div>
+  </section>
+  <section class="atlas-index" id="atlas-index">
+    <div class="atlas-index-head"><h2>地名索引</h2><label>检索 <input type="search" id="atlas-search" placeholder="地名、诗题或作者"></label></div>
+    <p id="atlas-empty" role="status" hidden>未找到相符的篇目。</p>
+    <div class="atlas-entries">{{ range $poems }}<a href="#poem-{{ .id }}" data-poem="{{ .id }}"><span>{{ .city }}{{ if ne .city .place }} · {{ .place }}{{ end }}</span><strong>{{ .title }}</strong><small>{{ .author }}</small></a>{{ end }}</div>
+  </section>
+  <details class="atlas-colophon"><summary>版本与图源</summary>
+    <p>诗文按篇末所引版本转为简体，部分标点按今例处理。节录处标明「节选」。地图标记为地理示意，亦包括诗中遥想之地与书信寄达之地。</p>
+    <p>地形、河流与分区取自 <a href="https://www.naturalearthdata.com/">Natural Earth</a>。封面取自清代华嵒于 1745 年所绘的古诗画册 <a href="https://www.clevelandart.org/art/1982.68.1" lang="en">Scholar under a Pine Tree</a>；页首为南宋手卷 <a href="https://www.clevelandart.org/art/1933.220" lang="en">Cloudy Mountains</a>。两图均藏于克利夫兰艺术博物馆（CC0）。</p>
+  </details>
+  <noscript><p>启用 JavaScript 可以浏览地图。以下为诗文与释读。</p>{{ range $poems }}<section id="poem-{{ .id }}"><h3>{{ .place }} · {{ .title }}{{ if .excerpt }}（节选）{{ end }}</h3><p>{{ .era }} · {{ .author }}</p><p>{{ range .lines }}{{ . }}<br>{{ end }}</p><p>{{ .reading }}</p><a href="{{ .source }}">查阅原文</a></section>{{ end }}</noscript>
+  <script id="atlas-data" type="application/json">{{ $poems | jsonify | safeJS }}</script>
+</article>
+{{ end }}
+{{ define "extra_scripts" }}
+<script defer src="{{ "vendor/leaflet/leaflet.js" | relURL }}"></script>
+<script defer src="{{ "js/poetry-atlas.js" | relURL }}"></script>
+{{ end }}

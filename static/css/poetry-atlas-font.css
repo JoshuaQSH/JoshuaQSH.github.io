@@ -1,0 +1,10 @@
+@font-face {
+  font-family: "Atlas Song";
+  src: url("../images/poetry-atlas/atlas-song.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+.hodgepodge-link[lang="zh-Hans"] .hodgepodge-body {
+  font-family: "Times New Roman", Times, "Songti SC", "Noto Serif CJK SC", "Atlas Song", serif;
+}

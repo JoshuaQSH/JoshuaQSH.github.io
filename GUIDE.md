@@ -474,6 +474,25 @@ To add a dish, open `data/partner_menu.json`, find the category inside `categori
 
 The current categories are `肉类`, `鱼类`, `蛋类`, `蔬菜`, `汤类`, `主食`, `饮品`, `甜点`, and `零食`. Each category has a `logo` path that should point to a transparent PNG under `static/images/food_menu/`.
 
+## Poetry Atlas
+
+Edit `data/poetry_atlas.json` to update **诗行山河** at `/hodgepodge/poetry-atlas/`. Each entry supplies a map pin, an index entry and a reading. Copy the West Lake entry for the field names.
+
+- Give each poem a unique, stable `id`. Links ending in `#poem-<id>` can be shared directly.
+- Reuse the appropriate `region` code from another poem or from `static/data/poetry-provinces.json` (`properties.id`). Enter the Chinese province, city and site names, then decimal `lat` (north) and `lng` (east).
+- Prefer classical verse tied to a named place. Reuse the same city spelling within a region to group its poems in the reader. For the exact same landmark, reuse its name and coordinates so the poems share a pin; different sites in the same city keep their own pins.
+- Check the title, author, era and each line against the edition linked in `source`. Put one verse line or couplet per string in `lines`. Set `excerpt` to `true` if any portion is omitted. Write your own Chinese `reading` and distinguish the place described or imagined from a documented place of composition.
+- Array order determines previous/next navigation. Clicking a region opens its first listed poem unless one of its poems is already selected.
+- Run `python3 scripts/check_poetry_atlas.py` and `hugo server`, then open the page, select the new pin and follow its source link. The checker validates the data, not the historical claim.
+
+The bundled Noto Serif SC font is a subset. After adding new characters, you can refresh it with FontTools, Brotli and a local copy of the full Noto Serif SC variable TTF. From the repository root, run:
+
+```sh
+cat data/poetry_atlas.json content/hodgepodge/poetry-atlas.md layouts/hodgepodge/poetry-atlas.html static/js/poetry-atlas.js | \
+  pyftsubset /path/to/NotoSerifSC.ttf --text-file=/dev/stdin --flavor=woff2 \
+  --output-file=static/images/poetry-atlas/atlas-song.woff2
+```
+
 ## Photo Album Guide
 
 The photo album page is powered by three places:

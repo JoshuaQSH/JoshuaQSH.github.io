@@ -1,3 +1,6 @@
+{{ define "extra_head" }}
+<link rel="stylesheet" href="{{ "css/poetry-atlas-font.css" | relURL }}">
+{{ end }}
 {{ define "main" }}
   <header class="page-header">
     <h1>{{ .Title }}</h1>
@@ -10,7 +13,7 @@
     {{ range .Pages.ByDate.Reverse }}
       {{ $page := . }}
       <article class="hodgepodge-card">
-        <a class="hodgepodge-link" href="{{ $page.RelPermalink }}">
+        <a class="hodgepodge-link" href="{{ $page.RelPermalink }}"{{ with $page.Params.cardLang }} lang="{{ . }}"{{ end }}>
           {{ with $page.Params.image }}
             <div class="hodgepodge-thumb">
               <img src="{{ . | relURL }}" alt="{{ $page.Params.imageAlt | default $page.Title }}" loading="lazy" />
