@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10",
-  "generated_at_pretty": "December 10, 2026",
-  "generated_at_iso": "2026-12-10T22:47:41+00:00",
+  "generated_at": "2026-12-11",
+  "generated_at_pretty": "December 11, 2026",
+  "generated_at_iso": "2026-12-11T23:33:12+00:00",
   "summary_note": "This tracker loads the latest repo snapshot. The button below checks GitHub for a newer snapshot at most once per day in this browser; official pricing pages can still change between repo refreshes.",
   "history_note": "History lines use official pricing snapshots that are stored in this repo. Some providers only have one official snapshot recorded so far, while others mix successive flagship or promo models.",
   "chart_defaults": {
@@ -1068,14 +1068,14 @@
     "note": "Top 10 non-deprecated model/reasoning configurations by Artificial Analysis Intelligence Index. Scores, speeds and prices are from the same dated snapshot; benchmark versions can change, so scores are not necessarily comparable with older snapshots. Missing values remain unavailable. Blended prices use uncached input/output tokens in a 3:1 ratio, not AA's cache-weighted mix.",
     "source_url": "https://artificialanalysis.ai/models",
     "source_label": "Artificial Analysis models leaderboard",
-    "generated_at_pretty": "December 10, 2026",
+    "generated_at_pretty": "December 11, 2026",
     "models": [
       {
         "vendor": "Anthropic",
         "model": "Claude Fable 5.2 (Max, Default Fallback)",
         "short_label": "Claude Fable 5.2 (max)",
         "intelligence": 64.77,
-        "speed_tps": 110.38,
+        "speed_tps": 108.64,
         "blended_price": 16.0,
         "input_price": 8.0,
         "output_price": 40.0,
@@ -1084,11 +1084,37 @@
         "color": "#cc785c"
       },
       {
+        "vendor": "OpenAI",
+        "model": "GPT-6.3 Astra (Max)",
+        "short_label": "GPT-6.3 Astra (max)",
+        "intelligence": 64.03,
+        "speed_tps": null,
+        "blended_price": 16.0,
+        "input_price": 8.0,
+        "output_price": 40.0,
+        "detail_url": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+        "detail_label": "Model details",
+        "color": "#1f1f1f"
+      },
+      {
+        "vendor": "OpenAI",
+        "model": "GPT-6.3 Astra (Persistent)",
+        "short_label": "GPT-6.3 Astra (persistent)",
+        "intelligence": 62.96,
+        "speed_tps": null,
+        "blended_price": 16.0,
+        "input_price": 8.0,
+        "output_price": 40.0,
+        "detail_url": "https://artificialanalysis.ai/models/gpt-6-3-astra-persistent",
+        "detail_label": "Model details",
+        "color": "#1f1f1f"
+      },
+      {
         "vendor": "Anthropic",
         "model": "Claude Fable 5.2 (Xhigh, Default Fallback)",
         "short_label": "Claude Fable 5.2 (xhigh)",
         "intelligence": 62.22,
-        "speed_tps": 110.54,
+        "speed_tps": 108.47,
         "blended_price": 16.0,
         "input_price": 8.0,
         "output_price": 40.0,
@@ -1098,14 +1124,14 @@
       },
       {
         "vendor": "OpenAI",
-        "model": "GPT-6.2 Astra (Max)",
-        "short_label": "GPT-6.2 Astra (max)",
-        "intelligence": 62.19,
-        "speed_tps": 39.79,
+        "model": "GPT-6.3 Astra (Xhigh)",
+        "short_label": "GPT-6.3 Astra (xhigh)",
+        "intelligence": 62.17,
+        "speed_tps": 58.44,
         "blended_price": 16.0,
         "input_price": 8.0,
         "output_price": 40.0,
-        "detail_url": "https://artificialanalysis.ai/models/gpt-6-2-astra",
+        "detail_url": "https://artificialanalysis.ai/models/gpt-6-3-astra-xhigh",
         "detail_label": "Model details",
         "color": "#1f1f1f"
       },
@@ -1114,7 +1140,7 @@
         "model": "Claude Fable 5.2 (High, Default Fallback)",
         "short_label": "Claude Fable 5.2 (high)",
         "intelligence": 61.87,
-        "speed_tps": 108.31,
+        "speed_tps": 106.18,
         "blended_price": 16.0,
         "input_price": 8.0,
         "output_price": 40.0,
@@ -1123,24 +1149,11 @@
         "color": "#cc785c"
       },
       {
-        "vendor": "OpenAI",
-        "model": "GPT-6.2 Astra (Xhigh)",
-        "short_label": "GPT-6.2 Astra (xhigh)",
-        "intelligence": 61.76,
-        "speed_tps": 38.3,
-        "blended_price": 16.0,
-        "input_price": 8.0,
-        "output_price": 40.0,
-        "detail_url": "https://artificialanalysis.ai/models/gpt-6-2-astra-xhigh",
-        "detail_label": "Model details",
-        "color": "#1f1f1f"
-      },
-      {
         "vendor": "Google",
         "model": "Gemini 4 Neon (Xhigh)",
         "short_label": "Gemini 4 Neon (xhigh)",
         "intelligence": 61.55,
-        "speed_tps": 105.27,
+        "speed_tps": 104.02,
         "blended_price": 6.0,
         "input_price": 3.0,
         "output_price": 15.0,
@@ -1150,14 +1163,14 @@
       },
       {
         "vendor": "OpenAI",
-        "model": "GPT-6.2 Astra (High)",
-        "short_label": "GPT-6.2 Astra (high)",
-        "intelligence": 60.29,
-        "speed_tps": 36.6,
+        "model": "GPT-6.3 Astra (High)",
+        "short_label": "GPT-6.3 Astra (high)",
+        "intelligence": 61.05,
+        "speed_tps": 55.24,
         "blended_price": 16.0,
         "input_price": 8.0,
         "output_price": 40.0,
-        "detail_url": "https://artificialanalysis.ai/models/gpt-6-2-astra-high",
+        "detail_url": "https://artificialanalysis.ai/models/gpt-6-3-astra-high",
         "detail_label": "Model details",
         "color": "#1f1f1f"
       },
@@ -1166,7 +1179,7 @@
         "model": "Gemini 4 Carbon (High)",
         "short_label": "Gemini 4 Carbon (high)",
         "intelligence": 60.13,
-        "speed_tps": 73.05,
+        "speed_tps": 78.05,
         "blended_price": 8.0,
         "input_price": 4.0,
         "output_price": 20.0,
@@ -1179,32 +1192,19 @@
         "model": "Gemini 4 Neon (High)",
         "short_label": "Gemini 4 Neon (high)",
         "intelligence": 59.82,
-        "speed_tps": 107.15,
+        "speed_tps": 111.36,
         "blended_price": 6.0,
         "input_price": 3.0,
         "output_price": 15.0,
         "detail_url": "https://artificialanalysis.ai/models/gemini-4-neon-high",
         "detail_label": "Model details",
         "color": "#34A853"
-      },
-      {
-        "vendor": "Anthropic",
-        "model": "Claude Opus 5.5 (Max, Default Fallback)",
-        "short_label": "Claude Opus 5.5 (max)",
-        "intelligence": 59.12,
-        "speed_tps": 117.93,
-        "blended_price": 8.0,
-        "input_price": 4.0,
-        "output_price": 20.0,
-        "detail_url": "https://artificialanalysis.ai/models/claude-opus-5-5",
-        "detail_label": "Model details",
-        "color": "#cc785c"
       }
     ]
   },
   "provider_leaderboard": {
     "default_metric": "intelligence",
-    "generated_at_pretty": "December 10, 2026",
+    "generated_at_pretty": "December 11, 2026",
     "source_url": "https://artificialanalysis.ai/leaderboards/providers",
     "source_label": "Artificial Analysis provider leaderboard",
     "note": "Each provider rank uses that provider's best currently benchmarked endpoint for the selected metric, so the representative model can change across metrics.",
@@ -1225,8 +1225,8 @@
           {
             "rank": 2,
             "provider": "OpenAI",
-            "model": "GPT-6.2 Astra (max)",
-            "value": 62.189304,
+            "model": "GPT-6.3 Astra (max)",
+            "value": 64.03014,
             "detail_url": "https://artificialanalysis.ai/providers/openai",
             "detail_label": "Provider details"
           },
@@ -1264,14 +1264,6 @@
           },
           {
             "rank": 7,
-            "provider": "Together AI",
-            "model": "Kimi K3.1 Pro",
-            "value": 46.553634,
-            "detail_url": "https://artificialanalysis.ai/providers/togetherai",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 8,
             "provider": "Modal",
             "model": "Kimi K3.1 Pro",
             "value": 46.553634,
@@ -1279,7 +1271,7 @@
             "detail_label": "Provider details"
           },
           {
-            "rank": 9,
+            "rank": 8,
             "provider": "DeepInfra",
             "model": "Kimi K3.1 Pro",
             "value": 46.553634,
@@ -1287,7 +1279,7 @@
             "detail_label": "Provider details"
           },
           {
-            "rank": 10,
+            "rank": 9,
             "provider": "Makora",
             "model": "Kimi K3.1 Pro",
             "value": 46.553634,
@@ -1295,7 +1287,7 @@
             "detail_label": "Provider details"
           },
           {
-            "rank": 11,
+            "rank": 10,
             "provider": "Baseten",
             "model": "Kimi K3.1 Pro",
             "value": 46.553634,
@@ -1303,7 +1295,7 @@
             "detail_label": "Provider details"
           },
           {
-            "rank": 12,
+            "rank": 11,
             "provider": "Fireworks",
             "model": "Kimi K3.1 Pro",
             "value": 46.553634,
@@ -1311,7 +1303,7 @@
             "detail_label": "Provider details"
           },
           {
-            "rank": 13,
+            "rank": 12,
             "provider": "Databricks",
             "model": "Kimi K3.1 Pro",
             "value": 46.553634,
@@ -1319,7 +1311,7 @@
             "detail_label": "Provider details"
           },
           {
-            "rank": 14,
+            "rank": 13,
             "provider": "SiliconFlow",
             "model": "Kimi K3.1 Pro",
             "value": 46.553634,
@@ -1327,11 +1319,19 @@
             "detail_label": "Provider details"
           },
           {
-            "rank": 15,
+            "rank": 14,
             "provider": "Wafer",
             "model": "Kimi K3.1 Pro",
             "value": 46.553634,
             "detail_url": "https://artificialanalysis.ai/providers/wafer",
+            "detail_label": "Provider details"
+          },
+          {
+            "rank": 15,
+            "provider": "Together AI",
+            "model": "Kimi K3.1 Pro",
+            "value": 46.553634,
+            "detail_url": "https://artificialanalysis.ai/providers/togetherai",
             "detail_label": "Provider details"
           },
           {
@@ -1616,7 +1616,7 @@
           {
             "rank": 25,
             "provider": "Alibaba Cloud",
-            "model": "Qwen4 35B A3B (xhigh)",
+            "model": "Qwen4 35B A3B (high)",
             "value": 0.135,
             "detail_url": "https://artificialanalysis.ai/providers/alibaba_cloud",
             "detail_label": "Provider details"
@@ -1632,7 +1632,7 @@
             "rank": 1,
             "provider": "Cohere",
             "model": "Tiny Aya Global",
-            "value": 0.196181,
+            "value": 0.187733,
             "detail_url": "https://artificialanalysis.ai/providers/cohere",
             "detail_label": "Provider details"
           },
@@ -1640,7 +1640,7 @@
             "rank": 2,
             "provider": "Microsoft Azure",
             "model": "Phi-4 Multimodal",
-            "value": 0.509053,
+            "value": 0.498167,
             "detail_url": "https://artificialanalysis.ai/providers/azure",
             "detail_label": "Provider details"
           },
@@ -1648,7 +1648,7 @@
             "rank": 3,
             "provider": "DeepInfra",
             "model": "Phi-4",
-            "value": 0.587047,
+            "value": 0.616762,
             "detail_url": "https://artificialanalysis.ai/providers/deepinfra",
             "detail_label": "Provider details"
           },
@@ -1656,176 +1656,176 @@
             "rank": 4,
             "provider": "Cerebras",
             "model": "gpt-oss-120b (low)",
-            "value": 0.635579,
+            "value": 0.637615,
             "detail_url": "https://artificialanalysis.ai/providers/cerebras",
             "detail_label": "Provider details"
           },
           {
             "rank": 5,
-            "provider": "Baseten",
-            "model": "gpt-oss-120b (low)",
-            "value": 0.70877,
-            "detail_url": "https://artificialanalysis.ai/providers/baseten",
+            "provider": "Crusoe",
+            "model": "Nemotron 3 Nano (non-reasoning) (FP8)",
+            "value": 0.743545,
+            "detail_url": "https://artificialanalysis.ai/providers/crusoe",
             "detail_label": "Provider details"
           },
           {
             "rank": 6,
-            "provider": "Crusoe",
-            "model": "Nemotron 3 Nano (non-reasoning) (FP8)",
-            "value": 0.736506,
-            "detail_url": "https://artificialanalysis.ai/providers/crusoe",
+            "provider": "Baseten",
+            "model": "gpt-oss-120b (low)",
+            "value": 0.773583,
+            "detail_url": "https://artificialanalysis.ai/providers/baseten",
             "detail_label": "Provider details"
           },
           {
             "rank": 7,
             "provider": "CoreWeave",
             "model": "DeepSeek V4.1 Flash 1017 (non-reasoning)",
-            "value": 0.783018,
+            "value": 0.887972,
             "detail_url": "https://artificialanalysis.ai/providers/coreweave",
             "detail_label": "Provider details"
           },
           {
             "rank": 8,
-            "provider": "DeepSeek",
-            "model": "DeepSeek V4.1 Flash 1017 (non-reasoning)",
-            "value": 0.848052,
-            "detail_url": "https://artificialanalysis.ai/providers/deepseek",
+            "provider": "Scaleway",
+            "model": "Llama 3.3 70B",
+            "value": 0.90339,
+            "detail_url": "https://artificialanalysis.ai/providers/scaleway",
             "detail_label": "Provider details"
           },
           {
             "rank": 9,
-            "provider": "Scaleway",
-            "model": "Llama 3.3 70B",
-            "value": 0.892759,
-            "detail_url": "https://artificialanalysis.ai/providers/scaleway",
+            "provider": "DeepSeek",
+            "model": "DeepSeek V4.1 Flash 1017 (non-reasoning)",
+            "value": 0.94506,
+            "detail_url": "https://artificialanalysis.ai/providers/deepseek",
             "detail_label": "Provider details"
           },
           {
             "rank": 10,
             "provider": "Google",
             "model": "Llama 4 Scout Vertex",
-            "value": 0.941877,
+            "value": 0.953439,
             "detail_url": "https://artificialanalysis.ai/providers/google",
             "detail_label": "Provider details"
           },
           {
             "rank": 11,
-            "provider": "Together AI",
-            "model": "Qwen3.5 9B (non-reasoning) (FP8)",
-            "value": 0.959852,
-            "detail_url": "https://artificialanalysis.ai/providers/togetherai",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 12,
             "provider": "Parasail",
             "model": "Qwen3 Next 80B A3B",
-            "value": 0.96439,
+            "value": 0.996761,
             "detail_url": "https://artificialanalysis.ai/providers/parasail",
             "detail_label": "Provider details"
           },
           {
-            "rank": 13,
+            "rank": 12,
             "provider": "Makora",
             "model": "Gemma 4 26B A4B (non-reasoning)",
-            "value": 1.040496,
+            "value": 1.034663,
             "detail_url": "https://artificialanalysis.ai/providers/makora",
             "detail_label": "Provider details"
           },
           {
-            "rank": 14,
+            "rank": 13,
             "provider": "Amazon Bedrock",
             "model": "Llama 4 Maverick",
-            "value": 1.055063,
+            "value": 1.05254,
             "detail_url": "https://artificialanalysis.ai/providers/amazon_bedrock",
             "detail_label": "Provider details"
           },
           {
-            "rank": 15,
+            "rank": 14,
             "provider": "Modal",
             "model": "DeepSeek V4.1 Flash 1017 (non-reasoning)",
-            "value": 1.085138,
+            "value": 1.073646,
             "detail_url": "https://artificialanalysis.ai/providers/modal",
             "detail_label": "Provider details"
           },
           {
-            "rank": 16,
+            "rank": 15,
             "provider": "Alibaba Cloud",
             "model": "Qwen3 Omni 30B A3B",
-            "value": 1.175097,
+            "value": 1.156804,
             "detail_url": "https://artificialanalysis.ai/providers/alibaba_cloud",
             "detail_label": "Provider details"
           },
           {
-            "rank": 17,
+            "rank": 16,
             "provider": "Celeris",
             "model": "Celeris-1",
-            "value": 1.203822,
+            "value": 1.20053,
             "detail_url": "https://artificialanalysis.ai/providers/celeris",
+            "detail_label": "Provider details"
+          },
+          {
+            "rank": 17,
+            "provider": "Inco",
+            "model": "DeepSeek V4.1 Flash 1017 (non-reasoning) (FAST)",
+            "value": 1.238504,
+            "detail_url": "https://artificialanalysis.ai/providers/inco",
             "detail_label": "Provider details"
           },
           {
             "rank": 18,
             "provider": "Groq",
-            "model": "gpt-oss-120b (low)",
-            "value": 1.256195,
+            "model": "gpt-oss-20b (low)",
+            "value": 1.256677,
             "detail_url": "https://artificialanalysis.ai/providers/groq",
             "detail_label": "Provider details"
           },
           {
             "rank": 19,
-            "provider": "Nebius",
-            "model": "gpt-oss-120b (low) Base",
-            "value": 1.379763,
-            "detail_url": "https://artificialanalysis.ai/providers/nebius",
+            "provider": "Databricks",
+            "model": "Qwen3 Next 80B A3B",
+            "value": 1.352172,
+            "detail_url": "https://artificialanalysis.ai/providers/databricks",
             "detail_label": "Provider details"
           },
           {
             "rank": 20,
-            "provider": "Databricks",
-            "model": "Qwen3 Next 80B A3B",
-            "value": 1.390322,
-            "detail_url": "https://artificialanalysis.ai/providers/databricks",
+            "provider": "Nebius",
+            "model": "gpt-oss-120b (low) Base",
+            "value": 1.392124,
+            "detail_url": "https://artificialanalysis.ai/providers/nebius",
             "detail_label": "Provider details"
           },
           {
             "rank": 21,
             "provider": "OpenAI",
             "model": "GPT-6 Luna (non-reasoning)",
-            "value": 1.410558,
+            "value": 1.458479,
             "detail_url": "https://artificialanalysis.ai/providers/openai",
             "detail_label": "Provider details"
           },
           {
             "rank": 22,
-            "provider": "Modular",
-            "model": "DeepSeek V4.1 Flash 1017 (non-reasoning)",
-            "value": 1.476251,
-            "detail_url": "https://artificialanalysis.ai/providers/modular",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 23,
-            "provider": "Inco",
-            "model": "DeepSeek V4.1 Flash 1017 (non-reasoning) (FAST)",
-            "value": 1.551081,
-            "detail_url": "https://artificialanalysis.ai/providers/inco",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 24,
             "provider": "Mistral",
             "model": "Ministral 3 3B",
-            "value": 1.63429,
+            "value": 1.556065,
             "detail_url": "https://artificialanalysis.ai/providers/mistral",
             "detail_label": "Provider details"
           },
           {
+            "rank": 23,
+            "provider": "Modular",
+            "model": "DeepSeek V4.1 Flash 1017 (non-reasoning)",
+            "value": 1.860608,
+            "detail_url": "https://artificialanalysis.ai/providers/modular",
+            "detail_label": "Provider details"
+          },
+          {
+            "rank": 24,
+            "provider": "Together AI",
+            "model": "Qwen3.5 9B (non-reasoning) (FP8)",
+            "value": 2.118534,
+            "detail_url": "https://artificialanalysis.ai/providers/togetherai",
+            "detail_label": "Provider details"
+          },
+          {
             "rank": 25,
-            "provider": "Inception",
-            "model": "Mercury 2.5",
-            "value": 2.188179,
-            "detail_url": "https://artificialanalysis.ai/providers/inception",
+            "provider": "SiliconFlow",
+            "model": "Gemma 4 26B A4B (non-reasoning) (FP8)",
+            "value": 2.500193,
+            "detail_url": "https://artificialanalysis.ai/providers/siliconflow",
             "detail_label": "Provider details"
           }
         ]
@@ -1853,14 +1853,6 @@
           },
           {
             "rank": 3,
-            "provider": "Together AI",
-            "model": "GLM-5.3-Flash (max)",
-            "value": 1048576.0,
-            "detail_url": "https://artificialanalysis.ai/providers/togetherai",
-            "detail_label": "Provider details"
-          },
-          {
-            "rank": 4,
             "provider": "Modal",
             "model": "Inkling (xhigh) (NVFP4)",
             "value": 1048576.0,
@@ -1868,7 +1860,7 @@
             "detail_label": "Provider details"
           },
           {
-            "rank": 5,
+            "rank": 4,
             "provider": "Parasail",
             "model": "Kimi K3.1 Pro",
             "value": 1048576.0,
@@ -1876,7 +1868,7 @@
             "detail_label": "Provider details"
           },
           {
-            "rank": 6,
+            "rank": 5,
             "provider": "DeepInfra",
             "model": "Kimi K3.1 Pro",
             "value": 1048576.0,
@@ -1884,7 +1876,7 @@
             "detail_label": "Provider details"
           },
           {
-            "rank": 7,
+            "rank": 6,
             "provider": "GMI",
             "model": "DeepSeek V4 Pro 0813 (max)",
             "value": 1048576.0,
@@ -1892,7 +1884,7 @@
             "detail_label": "Provider details"
           },
           {
-            "rank": 8,
+            "rank": 7,
             "provider": "Makora",
             "model": "MiMo-V2.6-Flash",
             "value": 1048576.0,
@@ -1900,7 +1892,7 @@
             "detail_label": "Provider details"
           },
           {
-            "rank": 9,
+            "rank": 8,
             "provider": "Mistral",
             "model": "GLM-5.4 (max)",
             "value": 1048576.0,
@@ -1908,7 +1900,7 @@
             "detail_label": "Provider details"
           },
           {
-            "rank": 10,
+            "rank": 9,
             "provider": "CoreWeave",
             "model": "Beam 1.0 (NVFP4)",
             "value": 1048576.0,
@@ -1916,7 +1908,7 @@
             "detail_label": "Provider details"
           },
           {
-            "rank": 11,
+            "rank": 10,
             "provider": "Multiverse Computing",
             "model": "GLM-5.4 (max)",
             "value": 1048576.0,
@@ -1924,7 +1916,7 @@
             "detail_label": "Provider details"
           },
           {
-            "rank": 12,
+            "rank": 11,
             "provider": "Zyphra",
             "model": "GLM-5.3-Flash (max)",
             "value": 1048576.0,
@@ -1932,7 +1924,7 @@
             "detail_label": "Provider details"
           },
           {
-            "rank": 13,
+            "rank": 12,
             "provider": "Baseten",
             "model": "Muse Spark Open (xhigh)",
             "value": 1048576.0,
@@ -1940,7 +1932,7 @@
             "detail_label": "Provider details"
           },
           {
-            "rank": 14,
+            "rank": 13,
             "provider": "Novita",
             "model": "GLM-5.3-Flash (max)",
             "value": 1048576.0,
@@ -1948,7 +1940,7 @@
             "detail_label": "Provider details"
           },
           {
-            "rank": 15,
+            "rank": 14,
             "provider": "Fireworks",
             "model": "GLM-5.3-Flash (max)",
             "value": 1048576.0,
@@ -1956,7 +1948,7 @@
             "detail_label": "Provider details"
           },
           {
-            "rank": 16,
+            "rank": 15,
             "provider": "Databricks",
             "model": "Kimi K3.1 Pro",
             "value": 1048576.0,
@@ -1964,7 +1956,7 @@
             "detail_label": "Provider details"
           },
           {
-            "rank": 17,
+            "rank": 16,
             "provider": "SiliconFlow",
             "model": "DeepSeek V4 Pro 0813 (max)",
             "value": 1048576.0,
@@ -1972,11 +1964,19 @@
             "detail_label": "Provider details"
           },
           {
-            "rank": 18,
+            "rank": 17,
             "provider": "Wafer",
             "model": "Kimi K3.1 Pro",
             "value": 1048576.0,
             "detail_url": "https://artificialanalysis.ai/providers/wafer",
+            "detail_label": "Provider details"
+          },
+          {
+            "rank": 18,
+            "provider": "Together AI",
+            "model": "GLM-5.3-Flash (max)",
+            "value": 1048576.0,
+            "detail_url": "https://artificialanalysis.ai/providers/togetherai",
             "detail_label": "Provider details"
           },
           {
@@ -2043,7 +2043,7 @@
     "note": "Lines start in 2021 and combine curated source-backed historical records with the latest Artificial Analysis model metadata. Model size tracks the largest open-weight/open-access LLM by total disclosed parameters for each year, so sparse MoE and dense models are not quality-equivalent. Output-token price uses public USD text-token API prices and excludes tool-call, image, audio, video, and subscription pricing.",
     "source_url": "https://artificialanalysis.ai/models",
     "source_label": "Artificial Analysis models",
-    "generated_at_pretty": "December 10, 2026",
+    "generated_at_pretty": "December 11, 2026",
     "start_date": "2021-01-01",
     "end_date": "2026-12-31",
     "default_metric": "model_size",
@@ -2199,7 +2199,7 @@
             "year": 2025
           },
           {
-            "date": "2026-12-10",
+            "date": "2026-12-11",
             "vendor": "OpenAI",
             "model": "o1-pro",
             "short_label": "o1-pro",
